@@ -1,0 +1,30 @@
+DrawerLog lab1 boot mcu=STM32C031C6 clock=48000000 uart=115200
+INIT gpio=OK adc=OK i2c=OK uart=OK
+PROBE addr=0x68 status=0 error=0
+tick 1 led=0
+tick 2 led=1
+tick 3 led=0
+tick 4 led=1
+tick 5 led=0
+tick 6 led=1
+tick 7 led=0
+tick 8 led=1
+tick 9 led=0
+tick 10 led=1
+tick 11 led=0
+tick 12 led=1
+tick 13 led=0
+tick 14 led=1
+tick 15 led=0
+tick 16 led=1
+tick 17 led=0
+tick 18 led=1
+tick 19 led=0
+tick 20 led=1
+tick 21 led=0
+tick 22 led=1
+tick 23 led=0
+tick 24 led=1
+tick 25 led=0
+tick 26 led=1
+tick 27 led=0

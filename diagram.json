@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "author": "template",
+  "author": "log4ik",
   "editor": "wokwi",
   "parts": [
     {
@@ -9,11 +9,189 @@
       "top": 0,
       "left": 0,
       "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -10,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 240,
+      "left": 300,
+      "attrs": {
+        "channelNames": "SCL,SDA,TX,LED,D4,D5,D6,D7",
+        "bufferSize": "1000000"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 115,
+      "left": 300,
+      "attrs": {
+        "lux": "10"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "contact",
+      "top": 190,
+      "left": -130,
+      "attrs": {
+        "color": "blue",
+        "label": "OPEN"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rscl",
+      "top": -120,
+      "left": 270,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rsda",
+      "top": -80,
+      "left": 410,
+      "attrs": {
+        "value": "4700"
+      }
     }
   ],
   "connections": [
-    ["$serialMonitor:TX", "nucleo:PA3", "", []],
-    ["$serialMonitor:RX", "nucleo:PA2", "", []]
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:AD0",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "imu:SCL",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "imu:SDA",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "logic:D1",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D2",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA5",
+      "logic:D3",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "ldr:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "ldr:GND",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "nucleo:PA0",
+      "orange",
+      []
+    ],
+    [
+      "contact:1.l",
+      "nucleo:PA1",
+      "cyan",
+      []
+    ],
+    [
+      "contact:2.l",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "rscl:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rscl:2",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "rsda:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rsda:2",
+      "nucleo:PB9",
+      "blue",
+      []
+    ]
   ],
   "dependencies": {}
 }
