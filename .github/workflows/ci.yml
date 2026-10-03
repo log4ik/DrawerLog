@@ -1,0 +1,10 @@
+name: DrawerLog build and host tests
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: make build
+      - run: make test
+      - run: make coverage

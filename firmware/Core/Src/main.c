@@ -22,7 +22,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
-#include <stdio.h>
+#include "board.h"
 
 /* USER CODE END Includes */
 
@@ -65,16 +65,6 @@ static void MX_USART2_UART_Init(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-int __io_putchar(int ch)
-{
-  uint8_t byte = (uint8_t)ch;
-  if (HAL_UART_Transmit(&huart2, &byte, 1, HAL_MAX_DELAY) != HAL_OK)
-  {
-    return EOF;
-  }
-  return ch;
-}
-
 /* USER CODE END 0 */
 
 /**
@@ -110,12 +100,7 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  printf("DrawerLog lab1 boot mcu=STM32C031C6 clock=%lu uart=115200\r\n", (unsigned long)SystemCoreClock);
-  printf("INIT gpio=OK adc=OK i2c=OK uart=OK\r\n");
-  HAL_StatusTypeDef probe = HAL_I2C_IsDeviceReady(&hi2c1, 0x68U << 1, 1, 10);
-  printf("PROBE addr=0x68 status=%u error=%lu\r\n", (unsigned)probe, (unsigned long)HAL_I2C_GetError(&hi2c1));
-  uint32_t last = HAL_GetTick();
-  unsigned led = 1;
+  board_start();
 
   /* USER CODE END 2 */
 
@@ -126,13 +111,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    uint32_t now = HAL_GetTick();
-    if ((uint32_t)(now - last) >= 1000U) {
-      last = now;
-      led ^= 1U;
-      HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
-      printf("tick %lu led=%u\r\n", (unsigned long)(now / 1000U), led);
-    }
+    board_step();
   }
   /* USER CODE END 3 */
 }
@@ -308,7 +287,7 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pin : User_Button_Pin */
   GPIO_InitStruct.Pin = User_Button_Pin;
-  GPIO_InitStruct.Mode = GPIO_MODE_IT_RISING;
+  GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   HAL_GPIO_Init(User_Button_GPIO_Port, &GPIO_InitStruct);
 
@@ -323,10 +302,6 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
   HAL_GPIO_Init(Led_GPIO_Port, &GPIO_InitStruct);
-
-  /* EXTI interrupt init*/
-  HAL_NVIC_SetPriority(EXTI4_15_IRQn, 0, 0);
-  HAL_NVIC_EnableIRQ(EXTI4_15_IRQn);
 
 /* USER CODE BEGIN MX_GPIO_Init_2 */
 /* USER CODE END MX_GPIO_Init_2 */

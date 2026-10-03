@@ -143,17 +143,15 @@ void SysTick_Handler(void)
 /**
   * @brief This function handles EXTI line 4 to 15 interrupts.
   */
-void EXTI4_15_IRQHandler(void)
-{
-  /* USER CODE BEGIN EXTI4_15_IRQn 0 */
-
-  /* USER CODE END EXTI4_15_IRQn 0 */
-  HAL_GPIO_EXTI_IRQHandler(User_Button_Pin);
-  /* USER CODE BEGIN EXTI4_15_IRQn 1 */
-
-  /* USER CODE END EXTI4_15_IRQn 1 */
-}
-
 /* USER CODE BEGIN 1 */
+extern I2C_HandleTypeDef hi2c1;
+extern UART_HandleTypeDef huart2;
+void I2C1_IRQHandler(void)
+{
+  HAL_I2C_EV_IRQHandler(&hi2c1);
+  HAL_I2C_ER_IRQHandler(&hi2c1);
+}
+void USART2_IRQHandler(void) { HAL_UART_IRQHandler(&huart2); }
+
 
 /* USER CODE END 1 */
