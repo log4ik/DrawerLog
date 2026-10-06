@@ -1,0 +1,201 @@
+Browser tab: 1, Title: "New STM32 Nucleo64 C031C6 Project - Wokwi Simulator", URL: "https://wokwi.com/projects/new/st-nucleo-c031c6".
+0 AXWebArea New STM32 Nucleo64 C031C6 Project - Wokwi Simulator, URL: wokwi.com/projects/new/st-nucleo-c031c6
+	1 container
+		2 container
+			3 link wokwi.com/
+			4 button SAVE
+			5 button
+			6 button SHARE
+			7 link Description: Docs, Value: docs.wokwi.com/?utm_source=wokwi
+			8 button toggle dark mode
+			9 button SIGN IN SIGN UP
+				10 text SIGN IN
+				11 text SIGN UP
+		12 container
+			13 container
+				14 button sketch.ino
+				15 button diagram.json
+					16 text diagram.json
+				17 button Library Manager
+				18 button
+				19 container
+					20 editor (settable) Description: Editor content;Press Alt+F1 for Accessibility Options., Value:     [
+      "nucleo:PB0",
+      "logic:D5",
+      "magenta",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
+
+					21 container
+						22 text 68  189 
+						23 content list
+							24 container
+								25 text "connections"
+								26 text :
+								27 text [
+							28 container
+								29 text [
+			30 container
+				31 button Simulation
+				32 container
+					33 button Restart the simulation
+					52 button Stop the simulation
+					53 button Pause
+				88 text 01:42.038 100%
+				64 container
+					65 text Photoresistor (LDR)
+					66 text ILLUMINATION (LUX)
+					67 slider (settable, integer) Value: 10, Details: 1
+					68 container
+						69 text 10  lux
+					70 button
+					71 image
+						72 container
+							73 text INT AD0 XCL XDA SDA SCL GND VCC
+					74 image logic
+						75 container
+							76 text D0 D1 D2 D3 D4 D5 D6 D7 GND
+						77 text LOGIC
+						78 text 618K samples
+					79 container
+						80 image
+							81 container
+								82 text PWR LED VCC GND DO AO DO LED
+					83 container contact
+						84 button OPEN blue pushbutton
+							85 image
+						86 text OPEN
+					87 image
+				56 container simple-tabpanel-0
+					57 text DrawerLog lab2 boot mcu=STM32C031C6 uart=115200 clock=48000000
+HELP p=WHO_AM_I n=probe_0x69 d=journal h=help
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+BUS gpio_idr=100 odr=0 mode=ebf0fffd pull=24050000 scl=1 sda=0 phase=5
+STATE ms=1000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=2000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=3000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=4000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=5000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=6000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=7000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=8000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=9000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+EVENT seq=1 ms=9560 flags=0x020 events=TILT open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+STATE ms=10000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=11000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=12000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=13000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=14000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=15000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=16000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=17000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=18000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=19000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=20000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+STATE ms=21000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=1 dropped=0
+EVENT seq=2 ms=21357 flags=0x001 events=OPEN open=1 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+STATE ms=22000 open=1 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=2 dropped=0
+EVENT seq=3 ms=22066 flags=0x002 events=CLOSE open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+STATE ms=23000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=24000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=25000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=26000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=27000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=28000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=29000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=30000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=31000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=32000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=33000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=34000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=35000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=36000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=37000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+STATE ms=38000 open=0 light=0 adc=3413 mv=2750 ax=599 ay=0 az=799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=3 dropped=0
+EVENT seq=4 ms=38660 flags=0x040 events=LEVEL open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+STATE ms=39000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+STATE ms=40000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+STATE ms=41000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+STATE ms=42000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+STATE ms=43000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+STATE ms=44000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+EVENT seq=5 ms=44360 flags=0x010 events=SHOCK open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1799 err=0
+STATE ms=45000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=46000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=47000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=48000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=49000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=50000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=51000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=52000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=53000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=54000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=55000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=56000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=57000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=58000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=59000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=60000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=61000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=62000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=63000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=64000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=65000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=66000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=67000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=68000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=69000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=70000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=71000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+STATE ms=72000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=5 dropped=0
+EVENT seq=6 ms=72304 flags=0x004 events=LIGHT_ON open=0 light=1 adc=680 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1799 err=0
+STATE ms=73000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=74000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=75000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=76000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=77000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=78000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=79000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+JOURNAL begin
+JOURNAL seq=1 ms=9560 flags=0x020 events=TILT open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+JOURNAL seq=2 ms=21357 flags=0x001 events=OPEN open=1 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+JOURNAL seq=3 ms=22066 flags=0x002 events=CLOSE open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=599 ay=0 az=799 err=0
+JOURNAL seq=4 ms=38660 flags=0x040 events=LEVEL open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=5 ms=44360 flags=0x010 events=SHOCK open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1799 err=0
+JOURNAL seq=6 ms=72304 flags=0x004 events=LIGHT_ON open=0 light=1 adc=680 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1799 err=0
+JOURNAL end
+STATE ms=80000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=81000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=82000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=83000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=84000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=85000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=86000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=87000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=88000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=89000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=90000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=91000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=92000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=93000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=94000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=95000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=96000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=97000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=98000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=99000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=100000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+STATE ms=101000 open=0 light=1 adc=680 mv=547 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+EVENT seq=7 ms=101904 flags=0x008 events=LIGHT_OFF open=0 light=0 adc=3413 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1799 err=0
+STATE ms=102000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1799 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=7 dropped=0
+
+					58 text field (settable)
+					59 button Serial plotter
+					60 button Auto scroll
+					61 button
+					62 button Collapse
+
+The focused UI element is 67 slider (settable, integer) Value: 10, Details: 1

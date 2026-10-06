@@ -1,0 +1,14 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="white",pad=0.2,nodesep=0.5,ranksep=0.5];
+  node [shape=box,style="rounded,filled",fillcolor="#edf3fa",color="#3d5674",fontname="Arial",fontsize=14,margin=0.16];
+  edge [fontname="Arial",fontsize=11,color="#3d5674"];
+  core [label="Core\nHSI48 · init · IRQ"];
+  board [label="Platform / board.c\nПланування · UART queue · HAL GPIO I²C"];
+  app [label="App / drawer.c\nКонтакт · світло · удар · нахил\nЖурнал 32 записи"];
+  dev [label="Devices / mpu6050.c\nID · init · burst · помилки"];
+  bus [label="sensor_bus_t\nstart / poll / cancel",fillcolor="#fff5df"];
+  hal [label="ST HAL + CMSIS\nGPIO · ADC · USART2 · TIM14"];
+  test [label="Host tests\nMock bus · captured bytes",fillcolor="#e9f4e8"];
+  core -> board;board -> app;board -> dev;dev -> bus;board -> bus [style=dashed,label="реалізація"];board -> hal;
+  test -> app [style=dashed];test -> dev [style=dashed];
+}

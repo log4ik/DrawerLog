@@ -2,6 +2,7 @@
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
+#include "captured_vector.h"
 
 static unsigned passed;
 #define RUN(test) do { test(); ++passed; puts("PASS " #test); } while (0)
@@ -154,7 +155,7 @@ static void driver_id_nack_timeout_and_retry(void)
     f.id=0x68;step(&d,&f,1001);f.poll_status=BUS_NACK;
     assert(step(&d,&f,1002) && d.status==BUS_NACK);
     setup(&d,&f,UINT32_MAX-10U);step(&d,&f,UINT32_MAX-10U);f.poll_status=BUS_BUSY;
-    assert(!step(&d,&f,8));assert(step(&d,&f,9) && d.status==BUS_TIMEOUT && f.cancels==1);
+    assert(!step(&d,&f,188));assert(step(&d,&f,189) && d.status==BUS_TIMEOUT && f.cancels==1);
     setup(&d,&f,0);f.start_status=BUS_ERROR;
     assert(step(&d,&f,0) && d.status==BUS_ERROR);
     setup(&d,&f,0);f.start_status=BUS_BUSY;
@@ -166,11 +167,21 @@ static void driver_id_nack_timeout_and_retry(void)
     for(uint32_t t=1201;t<1300 && !d.online;++t)step(&d,&f,t);
     assert(d.online);
 }
+static void captured_i2c_bytes_match_uart(void)
+{
+    mpu6050_t d; fake_t f; setup(&d,&f,0);
+    memcpy(f.data,captured_bytes,sizeof(captured_bytes));
+    bring_online(&d,&f);
+    assert(d.sample.ax==0 && d.sample.ay==0 && d.sample.az==1000);
+    assert(d.sample.gx==0 && d.sample.gy==0 && d.sample.gz==0);
+    assert(d.sample.temperature==2401);
+}
 int main(void)
 {
     RUN(units_and_signed_data);RUN(contact_and_bounce);RUN(light_hysteresis_and_contact_independence);
     RUN(simultaneous_events);RUN(shock_rearm_and_cooldown);RUN(tilt_dwell_hysteresis_and_dynamic_guard);
     RUN(errors_recovery_and_no_stale_shock);RUN(journal_wrap_and_timer_overflow);
     RUN(driver_sequence_and_diagnostics);RUN(driver_id_nack_timeout_and_retry);
+    RUN(captured_i2c_bytes_match_uart);
     printf("PASS total=%u\n",passed);return 0;
 }

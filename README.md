@@ -8,10 +8,14 @@
 
 Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi. Платформа Nucleo-C031C6.
 
-ЛР1: HAL bring-up, UART 115200 8N1, LED PA5, перевірка присутності MPU6050 на I²C. Драйвери й прикладна логіка належать до ЛР2.
+ЛР1, тег `lab1`: HAL bring-up, UART/LED, PRD та дві однакові чисті збірки.
+
+ЛР2: контакт PA1 з debounce 40 мс, LDR PA0 ADC, MPU6050 I²C на PB8/PB9, незалежні події та RAM-журнал на 32 записи. У Wokwi використовується кооперативний I²C через HAL GPIO; I2C1 AF6 з ЛР1 деініціалізується на старті. [Обґрунтування](docs/pinout.md).
 
 `make build` збирає прошивку. Схема `diagram.json`, налаштування Wokwi `wokwi.toml`.
 
 Відкрити цю папку у VS Code, виконати `make build`, потім F1 → `Wokwi: Start Simulator`. `make flash` і `make monitor` збирають прошивку й нагадують команду запуску форми B. Фізична плата не використовується.
 
-Документи: [PRD](docs/PRD.md), [компоненти](docs/hardware-components.md). Результати перевірок зберігають фактичний час запусків.
+`make test` запускає host-тести та перевіряє архітектуру й pinout. `make coverage` вимірює App/Devices. UART-команди: `p` WHO_AM_I, `n` навмисний NACK 0x69, `d` журнал, `h` довідка. Натиснута кнопка означає OPEN, світло є додатковим виміром. Пороги описано в PRD. Журнал втрачається при reset.
+
+Документи: [PRD](docs/PRD.md), [компоненти](docs/hardware-components.md), [pinout](docs/pinout.md), [архітектура](docs/architecture.md), [захвати й аналіз](docs/captures/analysis.md), [ЛР1 PDF](docs/SP_lab01_Логовський_ІО-35.pdf), [ЛР2 PDF](docs/SP_lab02_Логовський_ІО-35.pdf). Результати перевірок зберігають фактичний час запусків. Віддалений CI не запускався; конфігурацію включено до репозиторію. Фізична плата не перевірялася.

@@ -4,7 +4,7 @@ SRC = test_drawer.c ../firmware/App/drawer.c ../firmware/Devices/mpu6050.c
 .PHONY: test coverage clean
 test: build/test_drawer
 	./build/test_drawer
-build/test_drawer: $(SRC) ../firmware/App/drawer.h ../firmware/Devices/mpu6050.h
+build/test_drawer: $(SRC) captured_vector.h ../firmware/App/drawer.h ../firmware/Devices/mpu6050.h
 	mkdir -p build
 	$(CC) $(CFLAGS) $(SRC) -o $@
 coverage: test

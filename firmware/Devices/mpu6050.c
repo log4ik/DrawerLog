@@ -74,7 +74,7 @@ bool mpu_step(mpu6050_t *d, uint32_t now)
     if (d->pending) {
         bus_status_t status = d->bus.poll(d->bus.ctx);
         if (status == BUS_BUSY) {
-            if ((uint32_t)(now - d->started) < 20U) return false;
+            if ((uint32_t)(now - d->started) < 200U) return false;
             d->bus.cancel(d->bus.ctx);
             status = BUS_TIMEOUT;
         }

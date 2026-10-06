@@ -1,0 +1,90 @@
+Browser tab: 1, Title: "New STM32 Nucleo64 C031C6 Project - Wokwi Simulator", URL: "https://wokwi.com/projects/new/st-nucleo-c031c6".
+0 AXWebArea New STM32 Nucleo64 C031C6 Project - Wokwi Simulator, URL: wokwi.com/projects/new/st-nucleo-c031c6
+	1 container
+		2 container
+			3 link wokwi.com/
+			4 button SAVE
+			5 button
+			6 button SHARE
+			7 link Description: Docs, Value: docs.wokwi.com/?utm_source=wokwi
+			8 button toggle dark mode
+			9 button SIGN IN SIGN UP
+				10 text SIGN IN
+				11 text SIGN UP
+		12 container
+			13 container
+				14 button sketch.ino
+				15 button diagram.json
+					30 text diagram.json
+				16 button Library Manager
+				17 button
+				28 container
+					29 editor (settable) Description: Editor content;Press Alt+F1 for Accessibility Options., Value:     [
+      "nucleo:PB0",
+      "logic:D5",
+      "magenta",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
+
+					107 container
+						108 text 68  189 
+						109 content list
+							110 container
+								111 text "connections"
+								112 text :
+								113 text [
+							114 container
+								115 text [
+			20 container
+				21 button Simulation
+				22 container
+					23 button Restart the simulation
+					116 button Stop the simulation
+					117 button Pause
+				127 text 00:12.549 99%
+				26 container
+					93 image
+						94 container
+							95 text INT AD0 XCL XDA SDA SCL GND VCC
+					96 image logic
+						97 container
+							98 text D0 D1 D2 D3 D4 D5 D6 D7 GND
+						99 text LOGIC
+						119 text 78.1K samples
+					100 image
+						101 container
+							102 text PWR LED VCC GND DO AO DO LED
+					103 container contact
+						104 button OPEN blue pushbutton
+							105 image
+						106 text OPEN
+					27 image
+				120 container simple-tabpanel-0
+					121 text DrawerLog lab2 boot mcu=STM32C031C6 uart=115200 clock=48000000
+HELP p=WHO_AM_I n=probe_0x69 d=journal h=help
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+BUS gpio_idr=100 odr=0 mode=ebf0fffd pull=24050000 scl=1 sda=0 phase=5
+STATE ms=1000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=2000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=3000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=4000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+DIAG addr=0x69 status=2 id=0x00
+STATE ms=5000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=6000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=7000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=8000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=9000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=10000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=11000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+STATE ms=12000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+
+					122 text field (settable)
+					123 button Serial plotter
+					124 button Auto scroll
+					125 button
+					126 button Collapse
+
+The focused UI element is 122 text field (settable)

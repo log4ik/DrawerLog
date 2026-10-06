@@ -1,0 +1,30 @@
+{
+  "source": "docs/captures/normal-first-1200ms.vcd",
+  "sha256": "a436147397d75d93e21b0f61e547765338b9b869294fdc501d886f7780610c74",
+  "start_ns": 116924675,
+  "bytes": [
+    0,
+    0,
+    0,
+    0,
+    64,
+    0,
+    239,
+    92,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "expected_uart": {
+    "ax": 0,
+    "ay": 0,
+    "az": 1000,
+    "gx": 0,
+    "gy": 0,
+    "gz": 0,
+    "temperature": 2401
+  }
+}

@@ -1,4 +1,5 @@
 #include "board.h"
+
 #include "drawer.h"
 #include <stdio.h>
 #include <string.h>
@@ -16,40 +17,96 @@ static bool adc_pending, selftest;
 static unsigned dump_index, dump_count;
 static drawer_record_t dump_records[32];
 static char command;
-
-static bus_status_t hal_status(HAL_StatusTypeDef status)
+/* Software I2C over HAL open-drain GPIO: one edge per poll, no busy wait.
+ * PB8 SCL and PB9 SDA keep the same external wiring as lab1. */
+static uint8_t *bus_data, bus_addr, bus_reg, bus_byte;
+static unsigned bus_length, bus_index, bus_bit, bus_phase, bus_operation;
+static bool bus_read, bus_receiving;
+static uint32_t edge_at;
+static bus_status_t bus_result;
+static void wire_pin(uint16_t pin, bool release)
 {
-    if (status == HAL_OK) return BUS_OK;
-    if (status == HAL_BUSY) return BUS_BUSY;
-    if (status == HAL_TIMEOUT) return BUS_TIMEOUT;
-    return (HAL_I2C_GetError(&hi2c1) & HAL_I2C_ERROR_AF) ? BUS_NACK : BUS_ERROR;
+    GPIO_InitTypeDef p = {0};
+    p.Pin = pin; p.Pull = GPIO_PULLUP; p.Speed = GPIO_SPEED_FREQ_LOW;
+    p.Mode = release ? GPIO_MODE_INPUT : GPIO_MODE_OUTPUT_OD;
+    if (!release) HAL_GPIO_WritePin(GPIOB, pin, GPIO_PIN_RESET);
+    HAL_GPIO_Init(GPIOB, &p);
 }
-
+#define SCL(v) wire_pin(GPIO_PIN_8, (v) != 0)
+#define SDA(v) wire_pin(GPIO_PIN_9, (v) != 0)
+#define READ_SCL() (HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_8) == GPIO_PIN_SET)
+#define READ_SDA() (HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_9) == GPIO_PIN_SET)
+static uint32_t micros(void) { return (uint16_t)TIM14->CNT; }
+static void begin_byte(uint8_t value, bool receive)
+{
+    bus_byte = value; bus_bit = 0; bus_receiving = receive; bus_phase = 3;
+}
 static bus_status_t start_bus(void *ctx, uint8_t address, uint8_t reg, uint8_t *data, size_t len, bool write)
 {
     (void)ctx;
-    bus_state = BUS_BUSY;
-    HAL_StatusTypeDef status = write ?
-        HAL_I2C_Mem_Write_IT(&hi2c1, (uint16_t)address << 1, reg, I2C_MEMADD_SIZE_8BIT, data, (uint16_t)len) :
-        HAL_I2C_Mem_Read_IT(&hi2c1, (uint16_t)address << 1, reg, I2C_MEMADD_SIZE_8BIT, data, (uint16_t)len);
-    if (status != HAL_OK) bus_state = hal_status(status);
-    return hal_status(status);
+    if (!READ_SCL() || !READ_SDA()) return BUS_BUSY;
+    bus_data = data; bus_addr = address; bus_reg = reg; bus_length = (unsigned)len;
+    bus_read = !write; bus_index = 0; bus_operation = 0;
+    bus_result = BUS_OK; bus_state = BUS_BUSY; bus_phase = 0;
+    edge_at = micros();
+    return BUS_OK;
 }
-
-static bus_status_t poll_bus(void *ctx) { (void)ctx; return bus_state; }
+static bus_status_t poll_bus(void *ctx)
+{
+    (void)ctx;
+    uint32_t us = micros();
+    if ((uint16_t)(us - edge_at) < 5U) return BUS_BUSY;
+    edge_at = us;
+    switch (bus_phase) {
+    case 0: SDA(0); bus_phase = 1; break;                 /* START */
+    case 1: SCL(0); begin_byte((uint8_t)(bus_addr << 1), false); break;
+    case 3: SDA(bus_receiving || (bus_byte & 0x80U)); bus_phase = 4; break;
+    case 4: SCL(1); bus_phase = 5; break;
+    case 5:
+        if (!READ_SCL()) break;                         /* clock stretching */
+        if (bus_receiving) bus_byte = (uint8_t)((bus_byte << 1) | READ_SDA());
+        else bus_byte <<= 1;
+        SCL(0);
+        bus_phase = ++bus_bit == 8U ? 6U : 3U;
+        break;
+    case 6: SDA(!bus_receiving || bus_index + 1U == bus_length); bus_phase = 7; break;
+    case 7: SCL(1); bus_phase = 8; break;
+    case 8:
+        if (!READ_SCL()) break;
+        if (!bus_receiving && READ_SDA()) bus_result = BUS_NACK;
+        SCL(0); bus_phase = 9; break;
+    case 9:
+        if (bus_result != BUS_OK) { bus_phase = 20; break; }
+        if (bus_receiving) {
+            bus_data[bus_index++] = bus_byte;
+            if (bus_index == bus_length) bus_phase = 20;
+            else begin_byte(0, true);
+        } else if (bus_operation == 0) {
+            bus_operation = 1; begin_byte(bus_reg, false);
+        } else if (bus_operation == 1) {
+            if (bus_read) bus_phase = 10;
+            else { bus_operation = 3; begin_byte(bus_data[0], false); }
+        } else if (bus_operation == 2) begin_byte(0, true);
+        else bus_phase = 20;
+        break;
+    case 10: SDA(1); bus_phase = 11; break;
+    case 11: SCL(1); bus_phase = 12; break;
+    case 12: if (READ_SCL()) { SDA(0); bus_phase = 13; } break; /* repeated START */
+    case 13: SCL(0); bus_operation = 2; begin_byte((uint8_t)((bus_addr << 1) | 1U), false); break;
+    case 20: SDA(0); bus_phase = 21; break;
+    case 21: SCL(1); bus_phase = 22; break;
+    case 22:
+        if (!READ_SCL()) break;
+        SDA(1); bus_state = bus_result; return bus_state; /* STOP */
+    default: return BUS_ERROR;
+    }
+    return BUS_BUSY;
+}
 static void cancel_bus(void *ctx)
 {
     (void)ctx;
-    HAL_NVIC_DisableIRQ(I2C1_IRQn);
-    HAL_I2C_DeInit(&hi2c1);
-    HAL_I2C_Init(&hi2c1);
-    bus_state = BUS_TIMEOUT;
-    HAL_NVIC_EnableIRQ(I2C1_IRQn);
+    SDA(1); SCL(1); bus_state = BUS_TIMEOUT;
 }
-
-void HAL_I2C_MemRxCpltCallback(I2C_HandleTypeDef *h) { if (h == &hi2c1) bus_state = BUS_OK; }
-void HAL_I2C_MemTxCpltCallback(I2C_HandleTypeDef *h) { if (h == &hi2c1) bus_state = BUS_OK; }
-void HAL_I2C_ErrorCallback(I2C_HandleTypeDef *h) { if (h == &hi2c1) bus_state = hal_status(HAL_ERROR); }
 
 static void tx_next(void)
 {
@@ -107,9 +164,18 @@ void board_start(void)
     GPIO_InitTypeDef p = {0};
     p.Pin = ADC_MARKER_PIN; p.Mode = GPIO_MODE_OUTPUT_PP; p.Speed = GPIO_SPEED_FREQ_LOW;
     HAL_GPIO_Init(ADC_MARKER_PORT, &p);
-    HAL_NVIC_SetPriority(I2C1_IRQn, 1, 0); HAL_NVIC_EnableIRQ(I2C1_IRQn);
+    HAL_I2C_DeInit(&hi2c1);
+    GPIO_InitTypeDef bus_pin = {0};
+    bus_pin.Pin = GPIO_PIN_8 | GPIO_PIN_9;
+    bus_pin.Mode = GPIO_MODE_OUTPUT_OD; bus_pin.Pull = GPIO_PULLUP;
+    bus_pin.Speed = GPIO_SPEED_FREQ_LOW;
+    HAL_GPIO_Init(GPIOB, &bus_pin);
+    SCL(1); SDA(1);
     HAL_NVIC_SetPriority(USART2_IRQn, 2, 0); HAL_NVIC_EnableIRQ(USART2_IRQn);
     HAL_UART_Receive_IT(&huart2, &rx_byte, 1);
+    __HAL_RCC_TIM14_CLK_ENABLE();
+    TIM14->PSC = 47U; TIM14->ARR = 65535U;
+    TIM14->EGR = TIM_EGR_UG; TIM14->CR1 = TIM_CR1_CEN;
     uint32_t now = HAL_GetTick();
     mpu_init(&imu, (sensor_bus_t){0, start_bus, poll_bus, cancel_bus}, now);
     drawer_init(&drawer, now);
@@ -120,8 +186,12 @@ void board_start(void)
 void board_step(void)
 {
     uint32_t now = HAL_GetTick();
+    bool imu_update = mpu_step(&imu, now);
+    static uint32_t serviced_ms = UINT32_MAX;
+    if (now == serviced_ms && !imu_update) return;
+    serviced_ms = now;
     drawer_input_t input = {0};
-    if (mpu_step(&imu, now)) {
+    if (imu_update) {
         input.imu_fresh = true; input.imu_valid = imu.online;
         input.imu = imu.sample; input.error = imu.status;
     }
@@ -144,6 +214,8 @@ void board_step(void)
         char line[192];
         snprintf(line, sizeof(line), "SELFTEST contact=OK adc=%s mpu=%s id=0x%02x error=%u hal_error=%lu\r\n",
             drawer.latest.adc_valid ? "OK" : "FAIL", imu.online ? "OK" : "FAIL", imu.id, imu.status, (unsigned long)HAL_I2C_GetError(&hi2c1));
+        log_text(line);
+        snprintf(line, sizeof(line), "BUS gpio_idr=%lx odr=%lx mode=%lx pull=%lx scl=%u sda=%u phase=%u\r\n", (unsigned long)GPIOB->IDR, (unsigned long)GPIOB->ODR, (unsigned long)GPIOB->MODER, (unsigned long)GPIOB->PUPDR, READ_SCL(), READ_SDA(), bus_phase);
         log_text(line); selftest = true;
     }
     if ((uint32_t)(now - state_at) >= 1000U) {

@@ -1,0 +1,5 @@
+DrawerLog lab2 boot mcu=STM32C031C6 uart=115200 clock=48000000
+HELP p=WHO_AM_I n=probe_0x69 d=journal h=help
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+BUS gpio_idr=100 odr=0 mode=ebf0fffd pull=24050000 scl=1 sda=0 phase=5
+STATE ms=1000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0

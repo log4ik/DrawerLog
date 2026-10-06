@@ -1,0 +1,17 @@
+digraph G {
+ graph [rankdir=LR,bgcolor=white,pad=0.2,nodesep=0.4];
+ node [shape=record,fontname="Arial",fontsize=12,color="#324d69",style=filled,fillcolor="#f1f5fa"];
+ edge [fontname="Arial",fontsize=11];
+ mcu [label="NUCLEO-C031C6|{<scl> PB8 SCL|<sda> PB9 SDA|<adc> PA0 ADC|<contact> PA1 contact|<tx> PA2 TX|<rx> PA3 RX|<led> PA5 LD4|<mark> PB0 marker}"];
+ imu [label="MPU6050|{<scl> SCL|<sda> SDA|VCC=3V3 · GND|AD0=GND · 0x68}"];
+ ldr [label="LDR|<ao> AO|VCC=3V3 · GND"];
+ contact [label="Контакт OPEN|<low> Замикання до GND|PA1 pull-up"];
+ uart [label="UART monitor|<rx> RX|<tx> TX|115200 8N1"];
+ logic [label="Logic analyzer|D0=SCL · D1=SDA|D2=TX · D3=LED|D4=CONTACT · D5=ADC_MARKER|GND спільна"];
+ mcu:scl -> imu:scl [label="HAL GPIO I²C",color="#26743a"];
+ mcu:sda -> imu:sda [dir=both,color="#2254a0"];
+ mcu:adc -> ldr:ao [dir=back,label="0..3V3"];
+ mcu:contact -> contact:low [dir=back,label="LOW=open"];
+ mcu:tx -> uart:rx;mcu:rx -> uart:tx [dir=back];
+ mcu:mark -> logic [label="кожні 100 мс",style=dashed];
+}

@@ -20,4 +20,4 @@ flash monitor: build
 test coverage: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		sh -c 'python3 tools/check_architecture.py && make -C tests $@'
+		sh -c 'python3 tools/check_architecture.py && python3 tools/check_pinout.py && make -C tests $@'
