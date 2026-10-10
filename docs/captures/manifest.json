@@ -24,12 +24,26 @@
     {
       "source": "normal-first-1200ms.vcd",
       "output": "normal.sr",
-      "operation": "sigrok-cli -I vcd:downsample=500 -O sr"
+      "operation": "sigrok-cli -I vcd:downsample=500 native session output selected by -o, no -O"
     },
     {
       "source": "address-nack-window.vcd",
       "output": "address-nack.sr",
-      "operation": "sigrok-cli -I vcd:downsample=500 -O sr"
+      "operation": "sigrok-cli -I vcd:downsample=500 native session output selected by -o, no -O"
+    },
+    {
+      "source": "components-contact-light-motion.vcd",
+      "output": "contact-adc-window.vcd",
+      "range_ns": [
+        21300000000,
+        22150000000
+      ],
+      "operation": "crop, preceding initial levels, subtract start"
+    },
+    {
+      "source": "contact-adc-window.vcd",
+      "output": "contact-adc-window.sr",
+      "operation": "sigrok-cli -I vcd:downsample=500; native session output selected by -o without -O"
     }
   ],
   "files": [
@@ -47,6 +61,21 @@
       "file": "components-contact-light-motion.vcd",
       "bytes": 9848036,
       "sha256": "f3692e0ed0a7b91c7a602c35417cc6ef721b98cb6d38349a2c70a4317f39bdae"
+    },
+    {
+      "file": "contact-adc-window.sr",
+      "bytes": 8381,
+      "sha256": "52bce30c111ad9775c95a6ea119d2087e6e155d4eb655a1408894f17091f5b31"
+    },
+    {
+      "file": "contact-adc-window.vcd",
+      "bytes": 78036,
+      "sha256": "7092dbb3b305e556db48548c18be4d8a105c192fd61518a232d62df7f5f1a426"
+    },
+    {
+      "file": "final-smoke.vcd",
+      "bytes": 1265871,
+      "sha256": "03810ac84e0d3fdc0953a8ce4cdfc1095608ce964ac6725bb555e3a8d4b4d7b9"
     },
     {
       "file": "i2c-address-0x69-nack.vcd",
@@ -82,11 +111,6 @@
       "file": "normal.sr.pvs",
       "bytes": 1760,
       "sha256": "e6610214acde2ebdcaf6b56b0740907decaeb3fd94465f16809f9e2b9ea9c161"
-    },
-    {
-      "file": "final-smoke.vcd",
-      "bytes": 1265871,
-      "sha256": "03810ac84e0d3fdc0953a8ce4cdfc1095608ce964ac6725bb555e3a8d4b4d7b9"
     }
   ],
   "final_smoke_binary_manifest": "../lab2/evidence/binary-hashes.json"

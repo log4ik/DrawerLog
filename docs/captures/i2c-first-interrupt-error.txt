@@ -1,0 +1,29 @@
+Independent sigrok UART decode, 115200 8N1. Initial undecodable bytes are escaped, not replaced.
+\xff\xed=1 ax=0 ay=0 az=0 err=4
+SELFTEST contact=OK adc=OK mpu=FAIL id=0x00 error=4
+STATE ms=1000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=2000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=3000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=4000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=5000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=6000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=7000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=8000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=9000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=10000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=11000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=12000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=13000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=14000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=15000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=16000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=17000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=18000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=19000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=20000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=21000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=22000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=23000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=24000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=25000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0
+STATE ms=26000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=0 gx=0 gy=0 gz=0 temp_centi=0 imu_ok=0 adc_ok=1 count=1 dropped=0

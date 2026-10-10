@@ -35,9 +35,9 @@ PB0 позначає старт і отримання результату ADC, 
 ## Відтворення декодування
 
 ```sh
-sigrok-cli -i docs/captures/normal-first-1200ms.vcd -I vcd:downsample=500 -o /tmp/drawer-normal.sr -O sr
+sigrok-cli -i docs/captures/normal-first-1200ms.vcd -I vcd:downsample=500 -o /tmp/drawer-normal.sr
 sigrok-cli -i docs/captures/normal.sr -P i2c:scl=SCL:sda=SDA
-sigrok-cli -i docs/captures/normal.sr -P uart:rx=TX:baudrate=115200:data_bits=8:parity_type=none:stop_bits=1
+sigrok-cli -i docs/captures/normal.sr -P uart:rx=TX:baudrate=115200:data_bits=8:parity=none:stop_bits=1
 sigrok-cli -i docs/captures/address-nack.sr -P i2c:scl=SCL:sda=SDA
 python3 tools/analyze_capture.py docs/captures/normal-first-1200ms.vcd
 ```
@@ -47,3 +47,5 @@ PulseView 0.4.2: Create New Session, Open → normal.sr; Add protocol decoder �
 ## Перші невдалі реалізації та межі
 
 `i2c-first-interrupt-error.vcd/.txt` зберігають першу спробу HAL Mem/Sequential IT: self-test не проходив, HAL error=64 (SIZE), коректний burst не отримано. `i2c-short-deadline.vcd` зберігає наступну проблему: GPIO-транзакції не вкладалися в 20 мс. LL polling теж завершувався timeout. Точна причина початкової HAL/модельної помилки невідома. Фінальний GPIO-адаптер перевірено реальним запуском, але його повернення на HAL I2C1 потребує окремої перевірки на фізичній платі. Похідні записи не замінюють початкові; жодних фронтів для очікуваного результату не домальовано.
+
+UART також декодовано в реальному PulseView: pulseview-uart.png показує байти 32 37 35 30 20 61 78 (ASCII «2750 ax»). contact-adc-window.vcd/.sr — похідне вікно 21.300..22.150 с із запису компонентів; pulseview-contact-adc.png показує CONTACT, LED і періодичний PB0 разом. Для відновлення абсолютного часу до горизонтальної шкали додається 21.300 с.

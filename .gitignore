@@ -4,3 +4,6 @@ wokwi.vcd
 *.swp
 tests/build/
 core
+
+__pycache__/
+*.pyc
