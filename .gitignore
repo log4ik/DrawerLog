@@ -2,3 +2,13 @@
 firmware/build/
 wokwi.vcd
 *.swp
+tests/build/
+core
+
+__pycache__/
+*.pyc
+
+# Local authoring exports and preparation files
+**/report-source/
+/docs/lab1/evidence/wokwi-ax.txt
+/docs/lab2/evidence/first-run-ax.txt

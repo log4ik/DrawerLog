@@ -1,0 +1,2309 @@
+{
+  "file": "normal-first-1200ms.vcd",
+  "sha256": "a436147397d75d93e21b0f61e547765338b9b869294fdc501d886f7780610c74",
+  "timescale_ns": 1,
+  "segments": [
+    {
+      "start_ns": 5538950,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 6171400,
+          "last_bit_ns": 10076250,
+          "ack_ns": 10562250
+        },
+        {
+          "value": 117,
+          "hex": "75",
+          "bits": "01110101",
+          "ack": true,
+          "first_bit_ns": 11195175,
+          "last_bit_ns": 15011650,
+          "ack_ns": 15497475
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 16286225,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 16892625,
+          "last_bit_ns": 20673250,
+          "ack_ns": 21275775
+        },
+        {
+          "value": 104,
+          "hex": "68",
+          "bits": "01101000",
+          "ack": false,
+          "first_bit_ns": 21905225,
+          "last_bit_ns": 24134100,
+          "ack_ns": 24414850
+        }
+      ],
+      "stop_ns": 24858825
+    },
+    {
+      "start_ns": 24995325,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 25270325,
+          "last_bit_ns": 27332550,
+          "ack_ns": 27610025
+        },
+        {
+          "value": 107,
+          "hex": "6B",
+          "bits": "01101011",
+          "ack": true,
+          "first_bit_ns": 27964525,
+          "last_bit_ns": 30010225,
+          "ack_ns": 30285225
+        },
+        {
+          "value": 1,
+          "hex": "01",
+          "bits": "00000001",
+          "ack": true,
+          "first_bit_ns": 30595200,
+          "last_bit_ns": 32710925,
+          "ack_ns": 32985925
+        }
+      ],
+      "stop_ns": 33381175
+    },
+    {
+      "start_ns": 82641375,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 82916375,
+          "last_bit_ns": 84978575,
+          "ack_ns": 85253575
+        },
+        {
+          "value": 26,
+          "hex": "1A",
+          "bits": "00011010",
+          "ack": true,
+          "first_bit_ns": 85562550,
+          "last_bit_ns": 87619275,
+          "ack_ns": 87942275
+        },
+        {
+          "value": 3,
+          "hex": "03",
+          "bits": "00000011",
+          "ack": true,
+          "first_bit_ns": 88249775,
+          "last_bit_ns": 90311975,
+          "ack_ns": 90589450
+        }
+      ],
+      "stop_ns": 91032700
+    },
+    {
+      "start_ns": 91168450,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 91443450,
+          "last_bit_ns": 93508150,
+          "ack_ns": 93831150
+        },
+        {
+          "value": 25,
+          "hex": "19",
+          "bits": "00011001",
+          "ack": true,
+          "first_bit_ns": 94137650,
+          "last_bit_ns": 96194350,
+          "ack_ns": 96471825
+        },
+        {
+          "value": 9,
+          "hex": "09",
+          "bits": "00001001",
+          "ack": true,
+          "first_bit_ns": 96827325,
+          "last_bit_ns": 98889550,
+          "ack_ns": 99164550
+        }
+      ],
+      "stop_ns": 99562275
+    },
+    {
+      "start_ns": 99746025,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 100021000,
+          "last_bit_ns": 102083225,
+          "ack_ns": 102358225
+        },
+        {
+          "value": 27,
+          "hex": "1B",
+          "bits": "00011011",
+          "ack": true,
+          "first_bit_ns": 102715200,
+          "last_bit_ns": 104793350,
+          "ack_ns": 105068350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 105375850,
+          "last_bit_ns": 107482350,
+          "ack_ns": 107805350
+        }
+      ],
+      "stop_ns": 108200600
+    },
+    {
+      "start_ns": 108336350,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 108613825,
+          "last_bit_ns": 110724050,
+          "ack_ns": 110999050
+        },
+        {
+          "value": 28,
+          "hex": "1C",
+          "bits": "00011100",
+          "ack": true,
+          "first_bit_ns": 111305550,
+          "last_bit_ns": 113362250,
+          "ack_ns": 113687725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 113995225,
+          "last_bit_ns": 116068425,
+          "ack_ns": 116343425
+        }
+      ],
+      "stop_ns": 116789175
+    },
+    {
+      "start_ns": 116924675,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 117199675,
+          "last_bit_ns": 119261875,
+          "ack_ns": 119539350
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 119893850,
+          "last_bit_ns": 121939550,
+          "ack_ns": 122214550
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 122609550,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 122934300,
+          "last_bit_ns": 124991000,
+          "ack_ns": 125266000
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 125568975,
+          "last_bit_ns": 127622925,
+          "ack_ns": 127957175
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 128255675,
+          "last_bit_ns": 130309650,
+          "ack_ns": 130598375
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 130944875,
+          "last_bit_ns": 132998825,
+          "ack_ns": 133285075
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 133586050,
+          "last_bit_ns": 135688025,
+          "ack_ns": 135974275
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 136272775,
+          "last_bit_ns": 138326725,
+          "ack_ns": 138615450
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 138961950,
+          "last_bit_ns": 141015925,
+          "ack_ns": 141302175
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 141603150,
+          "last_bit_ns": 143705100,
+          "ack_ns": 143991350
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 144289850,
+          "last_bit_ns": 146343800,
+          "ack_ns": 146632550
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 146979050,
+          "last_bit_ns": 149033000,
+          "ack_ns": 149319250
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 149620225,
+          "last_bit_ns": 151722175,
+          "ack_ns": 152008425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 152306925,
+          "last_bit_ns": 154360900,
+          "ack_ns": 154697625
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 154996125,
+          "last_bit_ns": 157050075,
+          "ack_ns": 157336325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 157685300,
+          "last_bit_ns": 159739275,
+          "ack_ns": 160025525
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 160324025,
+          "last_bit_ns": 162377975,
+          "ack_ns": 162709200
+        }
+      ],
+      "stop_ns": 163102700
+    },
+    {
+      "start_ns": 216637825,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 216912825,
+          "last_bit_ns": 218975025,
+          "ack_ns": 219250025
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 219559025,
+          "last_bit_ns": 221604725,
+          "ack_ns": 221927725
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 222320225,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 222599450,
+          "last_bit_ns": 224704150,
+          "ack_ns": 224979150
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 225279650,
+          "last_bit_ns": 227333625,
+          "ack_ns": 227622350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 227968850,
+          "last_bit_ns": 230022800,
+          "ack_ns": 230309050
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 230610025,
+          "last_bit_ns": 232712000,
+          "ack_ns": 232998250
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 233296750,
+          "last_bit_ns": 235350700,
+          "ack_ns": 235687425
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 235985925,
+          "last_bit_ns": 238039900,
+          "ack_ns": 238326150
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 238627125,
+          "last_bit_ns": 240729075,
+          "ack_ns": 241015325
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 241313825,
+          "last_bit_ns": 243367775,
+          "ack_ns": 243704525
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 244003025,
+          "last_bit_ns": 246056975,
+          "ack_ns": 246343225
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 246692200,
+          "last_bit_ns": 248746150,
+          "ack_ns": 249032400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 249330900,
+          "last_bit_ns": 251384875,
+          "ack_ns": 251721600
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 252020100,
+          "last_bit_ns": 259985650,
+          "ack_ns": 260482400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 261107150,
+          "last_bit_ns": 265002250,
+          "ack_ns": 265498775
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 266123525,
+          "last_bit_ns": 270018875,
+          "ack_ns": 270515475
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 271140225,
+          "last_bit_ns": 274962800,
+          "ack_ns": 275280400
+        }
+      ],
+      "stop_ns": 275723850
+    },
+    {
+      "start_ns": 316632000,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 316907000,
+          "last_bit_ns": 318968200,
+          "ack_ns": 319243200
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 319552175,
+          "last_bit_ns": 321596900,
+          "ack_ns": 321919400
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 322311900,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 322591125,
+          "last_bit_ns": 324694325,
+          "ack_ns": 324969325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 325269825,
+          "last_bit_ns": 327322800,
+          "ack_ns": 327611525
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 327957525,
+          "last_bit_ns": 330010475,
+          "ack_ns": 330296725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 330597700,
+          "last_bit_ns": 332697925,
+          "ack_ns": 332984175
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 333282675,
+          "last_bit_ns": 335335625,
+          "ack_ns": 335624350
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 335970350,
+          "last_bit_ns": 338023300,
+          "ack_ns": 338309550
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 338610550,
+          "last_bit_ns": 340711000,
+          "ack_ns": 340997250
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 341295750,
+          "last_bit_ns": 343348700,
+          "ack_ns": 343684925
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 343983425,
+          "last_bit_ns": 346036400,
+          "ack_ns": 346322650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 346623625,
+          "last_bit_ns": 348724075,
+          "ack_ns": 349010325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 349308825,
+          "last_bit_ns": 351361800,
+          "ack_ns": 351698025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 351996525,
+          "last_bit_ns": 354049475,
+          "ack_ns": 354335725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 354684200,
+          "last_bit_ns": 356737175,
+          "ack_ns": 357023425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 357321925,
+          "last_bit_ns": 359374875,
+          "ack_ns": 359711100
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 360009600,
+          "last_bit_ns": 362062550,
+          "ack_ns": 362343300
+        }
+      ],
+      "stop_ns": 362786800
+    },
+    {
+      "start_ns": 416634675,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 416909675,
+          "last_bit_ns": 418970875,
+          "ack_ns": 419245875
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 419554850,
+          "last_bit_ns": 421599550,
+          "ack_ns": 421922050
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 422314550,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 422593800,
+          "last_bit_ns": 424697000,
+          "ack_ns": 424972000
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 425272500,
+          "last_bit_ns": 427325450,
+          "ack_ns": 427614175
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 427960175,
+          "last_bit_ns": 430013150,
+          "ack_ns": 430299400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 430600375,
+          "last_bit_ns": 432700825,
+          "ack_ns": 432987075
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 433285575,
+          "last_bit_ns": 435338550,
+          "ack_ns": 435627275
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 435973275,
+          "last_bit_ns": 438026225,
+          "ack_ns": 438312475
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 438613450,
+          "last_bit_ns": 440713925,
+          "ack_ns": 441000175
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 441298675,
+          "last_bit_ns": 443351625,
+          "ack_ns": 443687850
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 443986350,
+          "last_bit_ns": 446039300,
+          "ack_ns": 446325550
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 446674050,
+          "last_bit_ns": 448727000,
+          "ack_ns": 449013250
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 449311750,
+          "last_bit_ns": 451364700,
+          "ack_ns": 451700925
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 451999425,
+          "last_bit_ns": 454052400,
+          "ack_ns": 454338650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 454687125,
+          "last_bit_ns": 456740075,
+          "ack_ns": 457026325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 457324825,
+          "last_bit_ns": 459377800,
+          "ack_ns": 459714025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 460012525,
+          "last_bit_ns": 462065475,
+          "ack_ns": 462346225
+        }
+      ],
+      "stop_ns": 462789700
+    },
+    {
+      "start_ns": 516627325,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 516902325,
+          "last_bit_ns": 518963550,
+          "ack_ns": 519238550
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 519547525,
+          "last_bit_ns": 521592225,
+          "ack_ns": 521914725
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 522307225,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 522586450,
+          "last_bit_ns": 524689675,
+          "ack_ns": 524964675
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 525265175,
+          "last_bit_ns": 527318125,
+          "ack_ns": 527606850
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 527952850,
+          "last_bit_ns": 530005550,
+          "ack_ns": 530291800
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 530592800,
+          "last_bit_ns": 532693250,
+          "ack_ns": 532979500
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 533278000,
+          "last_bit_ns": 535330950,
+          "ack_ns": 535619675
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 535965675,
+          "last_bit_ns": 538018650,
+          "ack_ns": 538304900
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 538605875,
+          "last_bit_ns": 540706325,
+          "ack_ns": 540992575
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 541291075,
+          "last_bit_ns": 543344050,
+          "ack_ns": 543680275
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 543978775,
+          "last_bit_ns": 546031725,
+          "ack_ns": 546317975
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 546618950,
+          "last_bit_ns": 548719425,
+          "ack_ns": 549005675
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 549304175,
+          "last_bit_ns": 551357125,
+          "ack_ns": 551693350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 551991850,
+          "last_bit_ns": 554044800,
+          "ack_ns": 554331050
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 554679550,
+          "last_bit_ns": 556732500,
+          "ack_ns": 557018750
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 557317250,
+          "last_bit_ns": 559370200,
+          "ack_ns": 559706425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 560004925,
+          "last_bit_ns": 562057900,
+          "ack_ns": 562338650
+        }
+      ],
+      "stop_ns": 562782125
+    },
+    {
+      "start_ns": 616629750,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 616904750,
+          "last_bit_ns": 618965950,
+          "ack_ns": 619240950
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 619549925,
+          "last_bit_ns": 621594650,
+          "ack_ns": 621917150
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 622309650,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 622588875,
+          "last_bit_ns": 624692075,
+          "ack_ns": 624967075
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 625267575,
+          "last_bit_ns": 627320550,
+          "ack_ns": 627609275
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 627955275,
+          "last_bit_ns": 630008225,
+          "ack_ns": 630294475
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 630595450,
+          "last_bit_ns": 632695925,
+          "ack_ns": 632982175
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 633280675,
+          "last_bit_ns": 635333625,
+          "ack_ns": 635622350
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 635968350,
+          "last_bit_ns": 638021300,
+          "ack_ns": 638307550
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 638608550,
+          "last_bit_ns": 640709000,
+          "ack_ns": 640995250
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 641293750,
+          "last_bit_ns": 643346700,
+          "ack_ns": 643682925
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 643981425,
+          "last_bit_ns": 646034400,
+          "ack_ns": 646320650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 646669125,
+          "last_bit_ns": 648722075,
+          "ack_ns": 649008325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 649306825,
+          "last_bit_ns": 651359775,
+          "ack_ns": 651696025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 651994525,
+          "last_bit_ns": 654047475,
+          "ack_ns": 654333725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 654682200,
+          "last_bit_ns": 656735150,
+          "ack_ns": 657021400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 657319900,
+          "last_bit_ns": 659372875,
+          "ack_ns": 659709100
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 660007525,
+          "last_bit_ns": 662060300,
+          "ack_ns": 662341050
+        }
+      ],
+      "stop_ns": 662784525
+    },
+    {
+      "start_ns": 716622650,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 716897650,
+          "last_bit_ns": 718958875,
+          "ack_ns": 719233875
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 719542850,
+          "last_bit_ns": 721587550,
+          "ack_ns": 721910050
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 722302550,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 722581775,
+          "last_bit_ns": 724685000,
+          "ack_ns": 724960000
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 725260500,
+          "last_bit_ns": 727313200,
+          "ack_ns": 727601925
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 727947925,
+          "last_bit_ns": 730000900,
+          "ack_ns": 730287150
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 730588125,
+          "last_bit_ns": 732688575,
+          "ack_ns": 732974825
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 733273325,
+          "last_bit_ns": 735326275,
+          "ack_ns": 735615025
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 735961025,
+          "last_bit_ns": 738013975,
+          "ack_ns": 738300225
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 738601200,
+          "last_bit_ns": 740701650,
+          "ack_ns": 740987900
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 741286400,
+          "last_bit_ns": 743339375,
+          "ack_ns": 743675600
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 743974100,
+          "last_bit_ns": 746027050,
+          "ack_ns": 746313300
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 746614275,
+          "last_bit_ns": 748714750,
+          "ack_ns": 749001000
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 749299500,
+          "last_bit_ns": 751352450,
+          "ack_ns": 751688675
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 751987175,
+          "last_bit_ns": 754040150,
+          "ack_ns": 754326400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 754674875,
+          "last_bit_ns": 756727825,
+          "ack_ns": 757014075
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 757312575,
+          "last_bit_ns": 759365525,
+          "ack_ns": 759701775
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 760000275,
+          "last_bit_ns": 762053225,
+          "ack_ns": 762333975
+        }
+      ],
+      "stop_ns": 762777450
+    },
+    {
+      "start_ns": 816625075,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 816900075,
+          "last_bit_ns": 818961275,
+          "ack_ns": 819236275
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 819545275,
+          "last_bit_ns": 821589975,
+          "ack_ns": 821912475
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 822304975,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 822584200,
+          "last_bit_ns": 824687400,
+          "ack_ns": 824962400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 825262900,
+          "last_bit_ns": 827315875,
+          "ack_ns": 827604600
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 827950600,
+          "last_bit_ns": 830003550,
+          "ack_ns": 830289800
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 830590775,
+          "last_bit_ns": 832691250,
+          "ack_ns": 832977500
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 833276000,
+          "last_bit_ns": 835328950,
+          "ack_ns": 835617675
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 835963675,
+          "last_bit_ns": 838016650,
+          "ack_ns": 838302900
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 838603875,
+          "last_bit_ns": 840704325,
+          "ack_ns": 840990575
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 841289075,
+          "last_bit_ns": 843342025,
+          "ack_ns": 843678275
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 843976775,
+          "last_bit_ns": 846029725,
+          "ack_ns": 846315975
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 846664450,
+          "last_bit_ns": 848717400,
+          "ack_ns": 849003650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 849302150,
+          "last_bit_ns": 851355125,
+          "ack_ns": 851691350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 851989850,
+          "last_bit_ns": 854042800,
+          "ack_ns": 854329050
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 854677525,
+          "last_bit_ns": 856730500,
+          "ack_ns": 857016750
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 857315250,
+          "last_bit_ns": 859368200,
+          "ack_ns": 859704425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 860002925,
+          "last_bit_ns": 862055900,
+          "ack_ns": 862336650
+        }
+      ],
+      "stop_ns": 862780125
+    },
+    {
+      "start_ns": 916618000,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 916893000,
+          "last_bit_ns": 918954200,
+          "ack_ns": 919229200
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 919538175,
+          "last_bit_ns": 921582900,
+          "ack_ns": 921905275
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 922297775,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 922576875,
+          "last_bit_ns": 924680075,
+          "ack_ns": 924955075
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 925255575,
+          "last_bit_ns": 927308525,
+          "ack_ns": 927597275
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 927943275,
+          "last_bit_ns": 929996225,
+          "ack_ns": 930282475
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 930583450,
+          "last_bit_ns": 932683900,
+          "ack_ns": 932970150
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 933268650,
+          "last_bit_ns": 935321625,
+          "ack_ns": 935610350
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 935956350,
+          "last_bit_ns": 938009300,
+          "ack_ns": 938295550
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 938596525,
+          "last_bit_ns": 940697000,
+          "ack_ns": 940983250
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 941281750,
+          "last_bit_ns": 943334700,
+          "ack_ns": 943670925
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 943969425,
+          "last_bit_ns": 946022400,
+          "ack_ns": 946308650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 946609625,
+          "last_bit_ns": 948710075,
+          "ack_ns": 948996325
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 949294825,
+          "last_bit_ns": 951347775,
+          "ack_ns": 951684025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 951982525,
+          "last_bit_ns": 954035475,
+          "ack_ns": 954321725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 954670200,
+          "last_bit_ns": 956723150,
+          "ack_ns": 957009400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 957307900,
+          "last_bit_ns": 959360875,
+          "ack_ns": 959697100
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 959995600,
+          "last_bit_ns": 962048550,
+          "ack_ns": 962329300
+        }
+      ],
+      "stop_ns": 962772775
+    },
+    {
+      "start_ns": 1016684275,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 1017240525,
+          "last_bit_ns": 1021070800,
+          "ack_ns": 1021556600
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 1022261800,
+          "last_bit_ns": 1026075950,
+          "ack_ns": 1026528200
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 1026968200,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 1027244950,
+          "last_bit_ns": 1029300650,
+          "ack_ns": 1029578150
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1029926150,
+          "last_bit_ns": 1031979100,
+          "ack_ns": 1032265350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1032566325,
+          "last_bit_ns": 1034666775,
+          "ack_ns": 1034953025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1035251525,
+          "last_bit_ns": 1037304500,
+          "ack_ns": 1037593225
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1037939225,
+          "last_bit_ns": 1039992175,
+          "ack_ns": 1040278425
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 1040579400,
+          "last_bit_ns": 1042679875,
+          "ack_ns": 1042966125
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1043264625,
+          "last_bit_ns": 1045317575,
+          "ack_ns": 1045606300
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 1045952300,
+          "last_bit_ns": 1048005275,
+          "ack_ns": 1048291525
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 1048592500,
+          "last_bit_ns": 1050692950,
+          "ack_ns": 1050979200
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1051277700,
+          "last_bit_ns": 1053330525,
+          "ack_ns": 1053666650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1053965150,
+          "last_bit_ns": 1056018100,
+          "ack_ns": 1056304350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1056605325,
+          "last_bit_ns": 1058705775,
+          "ack_ns": 1058992025
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1059290525,
+          "last_bit_ns": 1061343500,
+          "ack_ns": 1061679725
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1061978225,
+          "last_bit_ns": 1064031175,
+          "ack_ns": 1064317425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 1064665900,
+          "last_bit_ns": 1066718875,
+          "ack_ns": 1066999625
+        }
+      ],
+      "stop_ns": 1067393125
+    },
+    {
+      "start_ns": 1116611075,
+      "bytes": [
+        {
+          "value": 208,
+          "hex": "D0",
+          "bits": "11010000",
+          "ack": true,
+          "first_bit_ns": 1116886075,
+          "last_bit_ns": 1118947275,
+          "ack_ns": 1119222275
+        },
+        {
+          "value": 59,
+          "hex": "3B",
+          "bits": "00111011",
+          "ack": true,
+          "first_bit_ns": 1119531275,
+          "last_bit_ns": 1121575975,
+          "ack_ns": 1121898475
+        }
+      ],
+      "stop_ns": null
+    },
+    {
+      "start_ns": 1122290975,
+      "bytes": [
+        {
+          "value": 209,
+          "hex": "D1",
+          "bits": "11010001",
+          "ack": true,
+          "first_bit_ns": 1122570200,
+          "last_bit_ns": 1124673400,
+          "ack_ns": 1124948400
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1125248900,
+          "last_bit_ns": 1127301875,
+          "ack_ns": 1127590600
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1127936600,
+          "last_bit_ns": 1129989550,
+          "ack_ns": 1130275800
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1130576775,
+          "last_bit_ns": 1132677250,
+          "ack_ns": 1132963500
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1133262000,
+          "last_bit_ns": 1135314950,
+          "ack_ns": 1135603675
+        },
+        {
+          "value": 64,
+          "hex": "40",
+          "bits": "01000000",
+          "ack": true,
+          "first_bit_ns": 1135949675,
+          "last_bit_ns": 1138002650,
+          "ack_ns": 1138288900
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1138589875,
+          "last_bit_ns": 1140690325,
+          "ack_ns": 1140976575
+        },
+        {
+          "value": 239,
+          "hex": "EF",
+          "bits": "11101111",
+          "ack": true,
+          "first_bit_ns": 1141275075,
+          "last_bit_ns": 1143328025,
+          "ack_ns": 1143616775
+        },
+        {
+          "value": 92,
+          "hex": "5C",
+          "bits": "01011100",
+          "ack": true,
+          "first_bit_ns": 1143962775,
+          "last_bit_ns": 1146015725,
+          "ack_ns": 1146301975
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1146602950,
+          "last_bit_ns": 1148703400,
+          "ack_ns": 1148989650
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1149288150,
+          "last_bit_ns": 1151341125,
+          "ack_ns": 1151677350
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1151975850,
+          "last_bit_ns": 1154028800,
+          "ack_ns": 1154315050
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1154663525,
+          "last_bit_ns": 1156716500,
+          "ack_ns": 1157002750
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": true,
+          "first_bit_ns": 1157301250,
+          "last_bit_ns": 1159354200,
+          "ack_ns": 1159690425
+        },
+        {
+          "value": 0,
+          "hex": "00",
+          "bits": "00000000",
+          "ack": false,
+          "first_bit_ns": 1159988925,
+          "last_bit_ns": 1162041900,
+          "ack_ns": 1162322650
+        }
+      ],
+      "stop_ns": 1162766125
+    }
+  ],
+  "bursts": [
+    {
+      "start_ns": 116924675,
+      "stop_ns": 163102700,
+      "duration_ms": 46.178025,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 216637825,
+      "stop_ns": 275723850,
+      "duration_ms": 59.086025,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 316632000,
+      "stop_ns": 362786800,
+      "duration_ms": 46.1548,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 416634675,
+      "stop_ns": 462789700,
+      "duration_ms": 46.155025,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 516627325,
+      "stop_ns": 562782125,
+      "duration_ms": 46.1548,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 616629750,
+      "stop_ns": 662784525,
+      "duration_ms": 46.154775,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 716622650,
+      "stop_ns": 762777450,
+      "duration_ms": 46.1548,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 816625075,
+      "stop_ns": 862780125,
+      "duration_ms": 46.15505,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 916618000,
+      "stop_ns": 962772775,
+      "duration_ms": 46.154775,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 1016684275,
+      "stop_ns": 1067393125,
+      "duration_ms": 50.70885,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start_ns": 1116611075,
+      "stop_ns": 1162766125,
+      "duration_ms": 46.15505,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        239,
+        92,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "address_nacks": [],
+  "scl_median_period_us": 281.75,
+  "burst_start_intervals_ms": [
+    99.71315,
+    99.994175,
+    100.002675,
+    99.99265,
+    100.002425,
+    99.9929,
+    100.002425,
+    99.992925,
+    100.066275,
+    99.9268
+  ],
+  "adc_start_intervals_ms": [
+    99.4038,
+    99.83365,
+    100.000675,
+    99.992675,
+    100.00265,
+    99.992425,
+    100.0029,
+    99.992425,
+    100.002925,
+    101.3131,
+    99.67995
+  ],
+  "adc_markers": [
+    5265875,
+    104669675,
+    204503325,
+    304504000,
+    404496675,
+    504499325,
+    604491750,
+    704494650,
+    804487075,
+    904490000,
+    1005803100,
+    1105483050
+  ]
+}

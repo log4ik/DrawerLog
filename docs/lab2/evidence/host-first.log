@@ -1,0 +1,60 @@
+docker build -t drawerlog-build:local docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 363B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 0.0s done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi     binutils-arm-none-eabi     libnewlib-arm-none-eabi     gcc g++ gcovr python3 git     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:7ea565d2e093c41a44df0fef15f83be5074610c4165f5418a1dbc5280c4e230a done
+#7 exporting config sha256:fd1a098dac52ff13496cf4122b149f6aa95b8cf337637b52e2ce5e4a1b872746 done
+#7 exporting attestation manifest sha256:865066d22c38095630798a837ff1a8147f035069c5a8502b7899a3f24f9f20e4 done
+#7 exporting manifest list sha256:1b60de637389556441ab410cc04e929092f52d7a588c69a5c4ee68d6bde7f9f1 done
+#7 naming to docker.io/library/drawerlog-build:local done
+#7 unpacking to docker.io/library/drawerlog-build:local done
+#7 DONE 0.0s
+docker run --rm -v "/Users/pliffdax/Projects/university/Study/People/Логовський Роман Ігорович/2026-Fall/SP/Lab01/Work/DrawerLog:/workspace" -w /workspace \
+		--user "501:20" drawerlog-build:local \
+		sh -c 'python3 tools/check_architecture.py && make -C tests coverage'
+PASS architecture: App -> device types; Devices -> bus contract; no HAL/Platform/Core includes
+make: Entering directory '/workspace/tests'
+mkdir -p build
+gcc -std=c11 -g -O0 -Wall -Wextra -Werror --coverage -I../firmware/App -I../firmware/Devices test_drawer.c ../firmware/App/drawer.c ../firmware/Devices/mpu6050.c -o build/test_drawer
+./build/test_drawer
+PASS units_and_signed_data
+PASS contact_and_bounce
+PASS light_hysteresis_and_contact_independence
+PASS simultaneous_events
+PASS shock_rearm_and_cooldown
+PASS tilt_dwell_hysteresis_and_dynamic_guard
+PASS errors_recovery_and_no_stale_shock
+PASS journal_wrap_and_timer_overflow
+PASS driver_sequence_and_diagnostics
+PASS driver_id_nack_timeout_and_retry
+PASS total=10
+gcovr -r .. --filter '../firmware/(App|Devices)/' --branches --print-summary --json-summary build/summary.json --html-details build/coverage.html --fail-under-line 95 --fail-under-branch 90
+(WARNING) Deprecated option --branches used, please use '--txt-metric branch' instead.
+(INFO) Reading coverage data...
+(INFO) Writing coverage report...
+lines: 100.0% (127 out of 127)
+functions: 100.0% (10 out of 10)
+branches: 99.2% (121 out of 122)
+make: Leaving directory '/workspace/tests'

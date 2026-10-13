@@ -1,0 +1,20 @@
+{
+  "source": "components-contact-light-motion.vcd",
+  "contact_to_led": [
+    {
+      "contact_ns": 21318940100,
+      "contact_value": 0,
+      "led_ns": 21362136250,
+      "latency_ms": 43.19615
+    },
+    {
+      "contact_ns": 22027849275,
+      "contact_value": 1,
+      "led_ns": 22070982000,
+      "latency_ms": 43.132725
+    }
+  ],
+  "median_scl_khz": 3.54924578527063,
+  "median_burst_period_ms": 99.99355,
+  "median_adc_marker_period_ms": 99.992675
+}

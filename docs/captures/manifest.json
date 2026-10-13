@@ -1,0 +1,117 @@
+{
+  "recording_date": "2026-10-16",
+  "raw_timescale": "1ns",
+  "derived_sampling_hz": 2000000,
+  "derivations": [
+    {
+      "source": "i2c-mpu6050-normal.vcd",
+      "output": "normal-first-1200ms.vcd",
+      "range_ns": [
+        0,
+        1200000000
+      ],
+      "operation": "exact prefix; no synthesized transitions"
+    },
+    {
+      "source": "i2c-address-0x69-nack.vcd",
+      "output": "address-nack-window.vcd",
+      "range_ns": [
+        3990000000,
+        4030000000
+      ],
+      "operation": "crop, retain preceding initial levels, subtract window start"
+    },
+    {
+      "source": "normal-first-1200ms.vcd",
+      "output": "normal.sr",
+      "operation": "sigrok-cli -I vcd:downsample=500 native session output selected by -o, no -O"
+    },
+    {
+      "source": "address-nack-window.vcd",
+      "output": "address-nack.sr",
+      "operation": "sigrok-cli -I vcd:downsample=500 native session output selected by -o, no -O"
+    },
+    {
+      "source": "components-contact-light-motion.vcd",
+      "output": "contact-adc-window.vcd",
+      "range_ns": [
+        21300000000,
+        22150000000
+      ],
+      "operation": "crop, preceding initial levels, subtract start"
+    },
+    {
+      "source": "contact-adc-window.vcd",
+      "output": "contact-adc-window.sr",
+      "operation": "sigrok-cli -I vcd:downsample=500; native session output selected by -o without -O"
+    }
+  ],
+  "files": [
+    {
+      "file": "address-nack-window.vcd",
+      "bytes": 13041,
+      "sha256": "0c9b52528e06ab0039081aa77c3d2625a548f7238480a48024a827991f7744cf"
+    },
+    {
+      "file": "address-nack.sr",
+      "bytes": 1520,
+      "sha256": "a3aac3735b46206eec170f2ed4ef5d62e4bb4f9ff1f1dee8eb5c9d1f1a6e43bf"
+    },
+    {
+      "file": "components-contact-light-motion.vcd",
+      "bytes": 9848036,
+      "sha256": "f3692e0ed0a7b91c7a602c35417cc6ef721b98cb6d38349a2c70a4317f39bdae"
+    },
+    {
+      "file": "contact-adc-window.sr",
+      "bytes": 8381,
+      "sha256": "52bce30c111ad9775c95a6ea119d2087e6e155d4eb655a1408894f17091f5b31"
+    },
+    {
+      "file": "contact-adc-window.vcd",
+      "bytes": 78036,
+      "sha256": "7092dbb3b305e556db48548c18be4d8a105c192fd61518a232d62df7f5f1a426"
+    },
+    {
+      "file": "final-smoke.vcd",
+      "bytes": 1265871,
+      "sha256": "03810ac84e0d3fdc0953a8ce4cdfc1095608ce964ac6725bb555e3a8d4b4d7b9"
+    },
+    {
+      "file": "i2c-address-0x69-nack.vcd",
+      "bytes": 1189447,
+      "sha256": "4bc5f790a76800f76214f939ef46ada36a5a6118b1df57434e4b200702046680"
+    },
+    {
+      "file": "i2c-first-interrupt-error.vcd",
+      "bytes": 302182,
+      "sha256": "3274c0ee098908d55d7fe26aa41bce48393d1c845dbc52163c31c6cbc705cfe2"
+    },
+    {
+      "file": "i2c-mpu6050-normal.vcd",
+      "bytes": 2775759,
+      "sha256": "54f017d68b5a81f98b0745b24855a68c1dd598cc5aa5600258433b57a2602cc6"
+    },
+    {
+      "file": "i2c-short-deadline.vcd",
+      "bytes": 320280,
+      "sha256": "9671f44138f8894ac8cae30e0e3c43c6ed2a158d90890d3956f614998a11dded"
+    },
+    {
+      "file": "normal-first-1200ms.vcd",
+      "bytes": 121167,
+      "sha256": "a436147397d75d93e21b0f61e547765338b9b869294fdc501d886f7780610c74"
+    },
+    {
+      "file": "normal.sr",
+      "bytes": 10361,
+      "sha256": "22b2159bd83b950bd68313faeebb4a780eb2db31af5e139915fd501bce52219f"
+    },
+    {
+      "file": "normal.sr.pvs",
+      "bytes": 1760,
+      "sha256": "e6610214acde2ebdcaf6b56b0740907decaeb3fd94465f16809f9e2b9ea9c161"
+    }
+  ],
+  "final_smoke_binary_manifest": "../lab2/evidence/binary-hashes.json"
+}

@@ -23,7 +23,7 @@
       "top": 240,
       "left": 300,
       "attrs": {
-        "channelNames": "SCL,SDA,TX,LED,D4,D5,D6,D7",
+        "channelNames": "SCL,SDA,TX,LED,CONTACT,ADC_MARKER,D6,D7",
         "bufferSize": "1000000"
       }
     },
@@ -190,6 +190,18 @@
       "rsda:2",
       "nucleo:PB9",
       "blue",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "logic:D4",
+      "cyan",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D5",
+      "magenta",
       []
     ]
   ],

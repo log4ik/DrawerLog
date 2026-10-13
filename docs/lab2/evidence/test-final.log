@@ -1,0 +1,53 @@
+docker build -t drawerlog-build:local docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 363B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi     binutils-arm-none-eabi     libnewlib-arm-none-eabi     gcc g++ gcovr python3 git     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:7ea565d2e093c41a44df0fef15f83be5074610c4165f5418a1dbc5280c4e230a done
+#7 exporting config sha256:fd1a098dac52ff13496cf4122b149f6aa95b8cf337637b52e2ce5e4a1b872746 done
+#7 exporting attestation manifest sha256:56aa0af51cde0af00af6cb756178c34377fadbb55606a3134f92acc1b771f11a done
+#7 exporting manifest list sha256:efd6f3e7d79e61bcc02c1b61c7c0955058d1ac4cf9fda916e5ca3a0a524ab079 done
+#7 naming to docker.io/library/drawerlog-build:local done
+#7 unpacking to docker.io/library/drawerlog-build:local done
+#7 DONE 0.0s
+docker run --rm -v "/Users/pliffdax/Projects/university/Study/People/Логовський Роман Ігорович/2026-Fall/SP/Lab01/Work/DrawerLog:/workspace" -w /workspace \
+		--user "501:20" drawerlog-build:local \
+		sh -c 'python3 tools/check_architecture.py && python3 tools/check_pinout.py && make -C tests test'
+PASS architecture: App -> device types; Devices -> bus contract; no HAL/Platform/Core includes
+PASS pinout: diagram + .ioc + explicit I2C1 AF6 -> HAL GPIO override + TIM14
+make: Entering directory '/workspace/tests'
+./build/test_drawer
+PASS units_and_signed_data
+PASS contact_and_bounce
+PASS light_hysteresis_and_contact_independence
+PASS simultaneous_events
+PASS shock_rearm_and_cooldown
+PASS tilt_dwell_hysteresis_and_dynamic_guard
+PASS errors_recovery_and_no_stale_shock
+PASS journal_wrap_and_timer_overflow
+PASS driver_sequence_and_diagnostics
+PASS driver_id_nack_timeout_and_retry
+PASS captured_i2c_bytes_match_uart
+PASS total=11
+make: Leaving directory '/workspace/tests'
