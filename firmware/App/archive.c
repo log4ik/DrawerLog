@@ -22,7 +22,7 @@ bool archive_valid(const archive_entry_t *e)
         e->word[14] == archive_crc(e);
 }
 static bool newer(uint32_t x, uint32_t y) { return (int32_t)(x - y) > 0; }
-static void unpack(const archive_entry_t *e, drawer_record_t *r)
+void archive_unpack(const archive_entry_t *e, drawer_record_t *r)
 {
     memset(r, 0, sizeof(*r));
     r->seq = e->word[1]; r->ms = e->word[2]; r->flags = e->word[3];
@@ -61,7 +61,7 @@ void archive_open(archive_t *a, archive_io_t io, drawer_t *d)
             uint32_t distance = a->last_seq - entry.word[1];
             if (archive_valid(&entry) && distance < 32U && !present[31U - distance]) {
                 unsigned pos = 31U - distance;
-                unpack(&entry, &d->journal[pos]);
+                archive_unpack(&entry, &d->journal[pos]);
                 present[pos] = true;
             }
         }

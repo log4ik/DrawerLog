@@ -1,8 +1,8 @@
 [wokwi]
 version = 1
-firmware = 'artifacts/lab4/firmware.hex'
-elf = 'artifacts/lab4/firmware.elf'
-vcdFile = 'wokwi-rtos-demo.vcd'
+firmware = 'artifacts/lab5/firmware.hex'
+elf = 'artifacts/lab5/firmware.elf'
+vcdFile = 'wokwi-qp-demo.vcd'
 rfc2217ServerPort = 48506
 
 [[sdcard]]

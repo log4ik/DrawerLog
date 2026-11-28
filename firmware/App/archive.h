@@ -20,6 +20,7 @@ typedef struct {
     bool erase_pending, failed;
 } archive_t;
 uint32_t archive_crc(const archive_entry_t *entry);
+void archive_unpack(const archive_entry_t *e, drawer_record_t *r);
 bool archive_valid(const archive_entry_t *entry);
 void archive_open(archive_t *a, archive_io_t io, drawer_t *drawer);
 bool archive_enqueue(archive_t *a, const drawer_record_t *record);

@@ -41,7 +41,7 @@
 #define DRAWERLOG_STACK_CHECK 2
 #endif
 #define configCHECK_FOR_STACK_OVERFLOW DRAWERLOG_STACK_CHECK
-#define configUSE_TICK_HOOK 0
+#define configUSE_TICK_HOOK 1
 #define configUSE_IDLE_HOOK 0
 #define INCLUDE_vTaskDelay 1
 #define INCLUDE_xTaskDelayUntil 1
@@ -60,5 +60,8 @@ void drawerlog_tick_marker(int high);
 #define configASSERT(x) do { if (!(x)) drawerlog_fatal("assert"); } while (0)
 #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
 #define portGET_RUN_TIME_COUNTER_VALUE() measure_us()
+void drawerlog_queue_peak(void *queue, unsigned count);
+#define traceQUEUE_SEND(q) drawerlog_queue_peak(q,(q)->uxMessagesWaiting+1U)
+#define traceQUEUE_SEND_FROM_ISR(q) traceQUEUE_SEND(q)
 #define traceTASK_SWITCHED_IN() drawerlog_switch((void *)pxCurrentTCB)
 #endif

@@ -81,9 +81,12 @@ endif
 
 # ASM sources
 ifeq ($(RTOS),1)
-C_SOURCES := $(filter-out Platform/board.c Platform/measure.c,$(C_SOURCES)) RTOS/board_rtos.c RTOS/measure_rtos.c \
+C_SOURCES := $(filter-out Platform/board.c Platform/sd_archive.c Platform/measure.c,$(C_SOURCES)) $(wildcard QP/*.c) RTOS/measure_rtos.c \
 Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
 Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c
+QPC = Middlewares/qpc
+QF = $(QPC)/src/qf
+C_SOURCES += $(QPC)/ports/freertos/qf_port.c $(addprefix $(QF)/,qep_hsm.c qf_act.c qf_qact.c qf_time.c qf_dyn.c qf_mem.c qf_ps.c qf_qeq.c)
 CFLAGS += -DDRAWERLOG_RTOS -DDRAWERLOG_TICK_HZ=$(TICK_HZ) -flto
 ifneq ($(BENCH),0)
 C_SOURCES += RTOS/os_bench.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
@@ -151,7 +154,7 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 ifeq ($(RTOS),1)
-C_INCLUDES += -IRTOS -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+C_INCLUDES += -IQP -I$(QPC)/include -I$(QPC)/ports/freertos -IRTOS -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
 endif
 
 

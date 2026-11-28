@@ -1,0 +1,6 @@
+#ifndef DRAWERLOG_QP_CONFIG_H
+#define DRAWERLOG_QP_CONFIG_H
+#define QF_MAX_ACTIVE 5U
+#define QF_MAX_EPOOL 2U
+#define QF_MAX_TICK_RATE 1U
+#endif
