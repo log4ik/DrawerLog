@@ -3,15 +3,18 @@
   "elf_sha256": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
   "hex_sha256": "8bf6a2736ace9b646578bb9ded5564d8b693e1aecf678c6eb29ab836153d763d",
   "initial_media_sha256": "ed4e62c3aeb814d5f3b56daba08b27f34400f022a1ad44567a2f232c5865df4f",
-  "continuous_mcu_ms": 2000,
-  "heartbeat_count": 3,
-  "event_count": 4,
+  "kind": "scenario",
   "valid": false,
   "validation_errors": [
     "insufficient_mcu_interval",
     "insufficient_events",
     "RuntimeError: 180 seconds without UART progress"
   ],
+  "first_ms": 1464,
+  "last_ms": 3464,
+  "heartbeat_count": 3,
+  "continuous_mcu_ms": 2000,
+  "event_count": 4,
   "fatal": [],
   "uart_sha256": "473101a54b3cfbc789ca0ebe56c8a36d3f2b73352e4501aaaff12208599511e6",
   "vcd_sha256": "899cfa27725915ecebe97ec29c56f30eb05a9324e166684331955f53f1a5a3b2"

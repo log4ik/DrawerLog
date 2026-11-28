@@ -3,14 +3,17 @@
   "elf_sha256": "0be3da8cb7e9eb46f1687a2ea802d8b52212d7ae06e2b0cfb4789b89171f4faf",
   "hex_sha256": "7b4003eece7d142aa90f3c10f55cdea5a5cb80e358849872e0f939bb789978ff",
   "initial_media_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
-  "continuous_mcu_ms": 44000,
-  "heartbeat_count": 45,
-  "event_count": 0,
+  "kind": "scenario",
   "valid": false,
   "validation_errors": [
     "insufficient_mcu_interval",
     "SerialException: connection failed (reader thread died)"
   ],
+  "first_ms": 1282,
+  "last_ms": 45282,
+  "heartbeat_count": 45,
+  "continuous_mcu_ms": 44000,
+  "event_count": 0,
   "fatal": [],
   "uart_sha256": "373f13eedf4c145caebbb97d875e0575e48538699dbfa7045ca23789d13e510c",
   "vcd_sha256": null

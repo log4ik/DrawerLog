@@ -1,0 +1,57 @@
+DrawerLog lab5 build=c5bd8978f870a092 mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_HAL_absolute_VCD
+ARCHIVE boot=2 recovered=32 rejected=0 next=32
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+STATE ms=1464 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=32 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=492 adc_first_ms=1464 imu_first_ms=158 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+LOAD useful_fg_us=765162 window_us=1518102 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000
+JOURNAL begin
+JOURNAL seq=1 boot=1 ms=1000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=2 boot=1 ms=2000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=3 boot=1 ms=3000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=4 boot=1 ms=4000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=5 boot=1 ms=5000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=6 boot=1 ms=6000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=7 boot=1 ms=7000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=8 boot=1 ms=8000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=9 boot=1 ms=9000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=10 boot=1 ms=10000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=11 boot=1 ms=11000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=12 boot=1 ms=12000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=13 boot=1 ms=13000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=14 boot=1 ms=14000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=15 boot=1 ms=15000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=16 boot=1 ms=16000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=17 boot=1 ms=17000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=18 boot=1 ms=18000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=19 boot=1 ms=19000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=20 boot=1 ms=20000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=21 boot=1 ms=21000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=22 boot=1 ms=22000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=23 boot=1 ms=23000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+EVENT seq=33 boot=2 ms=2167 flags=0x080 events=MPU_ERROR open=0 light=0 adc=4095 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3
+JOURNAL seq=24 boot=1 ms=24000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=25 boot=1 ms=25000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=26 boot=1 ms=26000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=27 boot=1 ms=27000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=28 boot=1 ms=28000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=29 boot=1 ms=29000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=30 boot=1 ms=30000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=31 boot=1 ms=31000 flags=0x001 events=OPEN open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL seq=32 boot=1 ms=32000 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+JOURNAL end
+STATE ms=2464 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=0 adc_ok=1 count=32 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=1 stack=556 adc_first_ms=1464 imu_first_ms=158 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=1 before=2026922 after=1993588 coarse_us=2026000 phase=27508 ipsr=0
+LOAD useful_fg_us=517770 window_us=986949 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000
+EVENT seq=34 boot=2 ms=3392 flags=0x100 events=MPU_RECOVER open=0 light=0 adc=4095 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+STATE ms=3464 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=32 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=2 stack=556 adc_first_ms=1464 imu_first_ms=158 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=1 before=2026922 after=1993588 coarse_us=2026000 phase=27508 ipsr=0
+LOAD useful_fg_us=516686 window_us=998199 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000

@@ -1,0 +1,23 @@
+{
+  "source_id": "c5bd8978f870a092",
+  "elf_sha256": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
+  "hex_sha256": "8bf6a2736ace9b646578bb9ded5564d8b693e1aecf678c6eb29ab836153d763d",
+  "initial_media_sha256": "9c3d3aa18ae117d777ac3ff7f777f7e8c068f9694369e9b9a136cc9b71911d6a",
+  "kind": "scenario",
+  "valid": false,
+  "validation_errors": [
+    "insufficient_mcu_interval",
+    "fatal",
+    "missing_clock_observer"
+  ],
+  "first_ms": null,
+  "last_ms": null,
+  "heartbeat_count": 0,
+  "continuous_mcu_ms": 0,
+  "event_count": 0,
+  "fatal": [
+    "FATAL qp-contract"
+  ],
+  "uart_sha256": "dd10845cf20481364d7b475afcfa6d6f33d7ba743de49d4e2dbfa54984f4d364",
+  "vcd_sha256": "96e331c48453c6a36cf46531a8b672f4ff9c7d254a407be890c322feb51c3fc6"
+}

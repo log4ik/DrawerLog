@@ -1,0 +1,15 @@
+{
+  "name": "startup-SPI-read",
+  "duration_ms": 1500,
+  "minimum_events": 0,
+  "commands": [
+    {
+      "at_ms": 1000,
+      "bytes": "d"
+    }
+  ],
+  "final_command": "q",
+  "final_margin_ms": 1000,
+  "max_gap_ms": 1500,
+  "host_safety_seconds": 85
+}

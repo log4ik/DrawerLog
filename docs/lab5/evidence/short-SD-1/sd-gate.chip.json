@@ -1,0 +1,11 @@
+{
+  "name": "SD data interruption fixture",
+  "author": "DrawerLog test",
+  "pins": [
+    "MCU_CS",
+    "SD_CS",
+    "SCK",
+    "MOSI",
+    "MARK"
+  ]
+}

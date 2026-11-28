@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-11-28T11:58:10.551085+00:00",
+  "finished_utc": "2026-11-28T12:00:16.252131+00:00",
+  "elf": "0be3da8cb7e9eb46f1687a2ea802d8b52212d7ae06e2b0cfb4789b89171f4faf",
+  "app_exit": -5,
+  "collector_exit": 1,
+  "collector_finished": true,
+  "port_closed": true
+}

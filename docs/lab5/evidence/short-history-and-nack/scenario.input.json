@@ -1,0 +1,19 @@
+{
+  "duration_ms": 3000,
+  "minimum_events": 0,
+  "commands": [
+    {
+      "at_ms": 1000,
+      "bytes": "n"
+    },
+    {
+      "at_ms": 2200,
+      "bytes": "d"
+    }
+  ],
+  "final_command": "q",
+  "name": "history-selection-and-negative-probe",
+  "final_margin_ms": 1000,
+  "max_gap_ms": 1500,
+  "host_safety_seconds": 85
+}

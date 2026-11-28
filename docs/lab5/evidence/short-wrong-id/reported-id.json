@@ -1,0 +1,19 @@
+{
+  "raw_sha256": "7ad8eab500e9effb8e9996489cff788c4cbd59ff9e2205a9942182784e2747f5",
+  "vcd": "611d61a91ce86112f7824b5002099cbde7ca6159a8b3a6a99922544f7e898131",
+  "raw_bytes": 126,
+  "wire_bytes": 126,
+  "wire_equals_raw": true,
+  "tx_text": "DrawerLog lab5 build=c5bd8978f870a092 mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_HAL_absolute_VCD\r\n",
+  "trace_end_ns": 104583508350,
+  "adc_rises": 0,
+  "last_tx_ns": 21135725,
+  "first_valid_burst_ns": 2181997275,
+  "last_valid_burst_ns": 104581863775,
+  "WHO_AM_I": [
+    113,
+    113,
+    104
+  ],
+  "bursts": 1025
+}

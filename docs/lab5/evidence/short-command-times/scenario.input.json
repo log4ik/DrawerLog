@@ -1,0 +1,19 @@
+{
+  "duration_ms": 2500,
+  "minimum_events": 0,
+  "commands": [
+    {
+      "at_ms": 800,
+      "bytes": "h"
+    },
+    {
+      "at_ms": 1600,
+      "bytes": "p"
+    }
+  ],
+  "final_command": "q",
+  "name": "command-times",
+  "final_margin_ms": 1000,
+  "max_gap_ms": 1500,
+  "host_safety_seconds": 90
+}

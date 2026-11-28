@@ -1,0 +1,19 @@
+{
+  "source_id": "5ad12e4cddbb3a08",
+  "elf_sha256": "b5e8eaed66a6c5cca7b86bb6fadcd7645109cfd8b16d57d89ecdf888579ddccb",
+  "hex_sha256": "9335bb7063792d9710bad9a4b8d3505d47be965d810f4b29dd0922a1c959f692",
+  "initial_media_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+  "kind": "scenario",
+  "valid": false,
+  "validation_errors": [
+    "observed_clock_reversal"
+  ],
+  "first_ms": 1281,
+  "last_ms": 4281,
+  "heartbeat_count": 4,
+  "continuous_mcu_ms": 3000,
+  "event_count": 5,
+  "fatal": [],
+  "uart_sha256": "497147fb36c34ec092cc285bc08a832dcb3ae7be6384de575073a5d96c9dbfb1",
+  "vcd_sha256": "e768eca92dd5e88343acac451589c50b8529302b5cb1192e90814f38a11b0d6d"
+}

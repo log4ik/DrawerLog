@@ -1,0 +1,20 @@
+{
+  "source_id": "578cff6a52c15f4b",
+  "elf_sha256": "a076db56015003fd012ddaaef6dd09245e64e8c530014b4db7f7f5b017a03dbb",
+  "hex_sha256": "cd7cdc0fda9db3093d12a0270d82ce2de435d260d1f558b1acac3cc4e8899576",
+  "initial_media_sha256": "30ff0b897f53a4686543c600d188c9a0b7ac78019e87e7eec36fe006674c40d6",
+  "kind": null,
+  "valid": false,
+  "validation_errors": [
+    "insufficient_mcu_interval",
+    "SerialException: connection failed (reader thread died)"
+  ],
+  "first_ms": 1000,
+  "last_ms": 12000,
+  "heartbeat_count": 12,
+  "continuous_mcu_ms": 11000,
+  "event_count": 0,
+  "fatal": [],
+  "uart_sha256": "668ec796811c2b9386d671e22c8783af44fc126074a4a8e97674d9a0ba9344e6",
+  "vcd_sha256": null
+}

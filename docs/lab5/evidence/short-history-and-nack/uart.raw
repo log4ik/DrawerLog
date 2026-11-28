@@ -1,0 +1,4 @@
+DrawerLog lab5 build=c5bd8978f870a092 mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_HAL_absolute_VCD
+
+QP_ERROR qf_dyn id=00000276
+FATAL qp-contract

@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "author": "log4ik",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -10,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 240,
+      "left": 300,
+      "attrs": {
+        "bufferSize": "8000000",
+        "channelNames": "CONTACT,ADC,REACTION,ARCHIVE,UART_RX,UART_TX,TASK2,TICK"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rscl",
+      "top": -120,
+      "left": 270,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rsda",
+      "top": -80,
+      "left": 410,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 400,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "chip-drawer-stim",
+      "id": "stim",
+      "top": 180,
+      "left": -180,
+      "attrs": {
+        "mode": "0",
+        "faultKind": "1"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:AD0",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "imu:SCL",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "imu:SDA",
+      "blue",
+      []
+    ],
+    [
+      "rscl:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rscl:2",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "rsda:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rsda:2",
+      "nucleo:PB9",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "sd:SCK",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "sd:DO",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "sd:DI",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "sd:CS",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "sd:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "sd:GND",
+      "black",
+      []
+    ],
+    [
+      "stim:CONTACT",
+      "nucleo:PA1",
+      "cyan",
+      []
+    ],
+    [
+      "stim:ADC",
+      "nucleo:PA0",
+      "orange",
+      []
+    ],
+    [
+      "stim:SDA",
+      "nucleo:PB9",
+      "blue",
+      []
+    ],
+    [
+      "stim:SCL",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "logic:D0",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D1",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB1",
+      "logic:D2",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB2",
+      "logic:D3",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D4",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D5",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA10",
+      "logic:D6",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA11",
+      "logic:D7",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

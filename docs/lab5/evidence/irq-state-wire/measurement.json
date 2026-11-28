@@ -1,0 +1,17 @@
+{
+  "source_id": "d7a28ae27f719198",
+  "elf_sha256": "34584e22fd3d77123de64a978003848ca12430ff12432eaba2e673c2e945efcb",
+  "hex_sha256": "8ebeb3171cc5913af4f239dbeac839481b4cae96aa4ced982f924ecbd3671978",
+  "initial_media_sha256": "30ff0b897f53a4686543c600d188c9a0b7ac78019e87e7eec36fe006674c40d6",
+  "kind": "boot",
+  "valid": true,
+  "validation_errors": [],
+  "first_ms": 7967,
+  "last_ms": 13967,
+  "heartbeat_count": 7,
+  "continuous_mcu_ms": 6000,
+  "event_count": 3,
+  "fatal": [],
+  "uart_sha256": "4261c885c2a29a0c62286bc156dce5270ff6138b59169e2a16aeafd33b1b6b4b",
+  "vcd_sha256": "b4bcdfbbd303dc92d56735323e0a412a59424d34171e3d49cafb728ec1ad2e65"
+}
