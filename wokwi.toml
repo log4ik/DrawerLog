@@ -1,9 +1,9 @@
 [wokwi]
 version = 1
-firmware = 'artifacts/lab3/firmware.hex'
-elf = 'artifacts/lab3/firmware.elf'
-vcdFile = 'wokwi-sd.vcd'
-rfc2217ServerPort = 43624
+firmware = 'artifacts/lab4/firmware.hex'
+elf = 'artifacts/lab4/firmware.elf'
+vcdFile = 'wokwi-rtos-demo.vcd'
+rfc2217ServerPort = 48506
 
 [[sdcard]]
 image = 'demo/drawerlog-sd.img'

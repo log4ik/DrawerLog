@@ -43,13 +43,13 @@ for l in lines:
         imu_stat={k:int(v) for k,v in re.findall(r'(n|min_us|avg_us|max_us)=(\d+)',l['text'])}
 differences=[]
 for (ms0,ns0),(ms1,ns1) in zip(state,state[1:]):differences.append((ns1-ns0)/1e6-(ms1-ms0))
-adc=[ns for ns,v in edges['ADC_MARKER'] if v==1]
+adc=[ns for ns,v in edges.get('ADC_MARKER',edges.get('ADC',[])) if v==1]
 latencies=[]
 for ns,v in edges['REACTION']:
     if ns==0:continue
     contact=[(ct,cv) for ct,cv in edges['CONTACT'] if ct<ns and cv==(0 if v else 1)]
     if contact:latencies.append({'reaction_ns':ns,'open':bool(v),'contact_ns':contact[-1][0],'latency_us':(ns-contact[-1][0])/1e3})
-flash=edges['FLASH'];widths=[]
+flash=edges.get('FLASH',edges.get('ARCHIVE',[]));widths=[]
 for (ns,v),(end,nv) in zip(flash,flash[1:]):
     if v==1 and nv==0:widths.append((end-ns)/1e3)
 load_error=[(load[i][1]-load[i-1][1])/1e3-load[i][0] for i in range(1,len(load))]

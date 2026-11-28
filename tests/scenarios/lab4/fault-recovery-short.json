@@ -1,0 +1,19 @@
+{
+  "duration_ms": 60000,
+  "minimum_events": 30,
+  "commands": [
+    {
+      "at_ms": 20000,
+      "bytes": "pn"
+    },
+    {
+      "at_ms": 30000,
+      "bytes": "d"
+    }
+  ],
+  "final_command": "dst",
+  "name": "fault-recovery-short",
+  "final_margin_ms": 5000,
+  "max_gap_ms": 1500,
+  "host_safety_seconds": 18000
+}

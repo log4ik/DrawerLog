@@ -24,7 +24,7 @@ static bool program(void *ctx, unsigned slot, unsigned pair, const uint32_t *w)
     }
     return true;
 }
-static archive_io_t io = {.read=read_entry, .erase=erase, .program=program};
+static archive_io_t io = {0, read_entry, erase, program};
 static drawer_record_t record(uint32_t seq)
 {
     return (drawer_record_t){.seq=seq, .ms=seq*100, .flags=EV_OPEN|EV_SHOCK,

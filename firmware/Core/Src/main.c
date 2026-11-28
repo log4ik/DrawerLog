@@ -24,6 +24,9 @@
 
 #include "board.h"
 #include "measure.h"
+#ifdef DRAWERLOG_RTOS
+#include "rtos.h"
+#endif
 
 /* USER CODE END Includes */
 
@@ -102,7 +105,11 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+#ifdef DRAWERLOG_RTOS
+  drawerlog_rtos_start();
+#else
   board_start();
+#endif
 
   /* USER CODE END 2 */
 
@@ -113,7 +120,9 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+#ifndef DRAWERLOG_RTOS
     board_step();
+#endif
   }
   /* USER CODE END 3 */
 }

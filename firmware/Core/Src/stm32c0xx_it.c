@@ -81,6 +81,7 @@ void NMI_Handler(void)
 /**
   * @brief This function handles Hard fault interrupt.
   */
+#ifndef DRAWERLOG_RTOS
 void HardFault_Handler(void)
 {
   /* USER CODE BEGIN HardFault_IRQn 0 */
@@ -92,10 +93,12 @@ void HardFault_Handler(void)
     /* USER CODE END W1_HardFault_IRQn 0 */
   }
 }
+#endif
 
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef DRAWERLOG_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -133,6 +136,7 @@ void SysTick_Handler(void)
   /* USER CODE END SysTick_IRQn 1 */
 }
 
+#endif
 /******************************************************************************/
 /* STM32C0xx Peripheral Interrupt Handlers                                    */
 /* Add here the Interrupt Handlers for the used peripherals.                  */
@@ -151,7 +155,21 @@ void I2C1_IRQHandler(void)
   HAL_I2C_EV_IRQHandler(&hi2c1);
   HAL_I2C_ER_IRQHandler(&hi2c1);
 }
-void USART2_IRQHandler(void) { HAL_UART_IRQHandler(&huart2); }
+#ifdef DRAWERLOG_BENCH
+extern void drawerlog_bench_irq_entry(void);
+#endif
+void USART2_IRQHandler(void)
+{
+#ifdef DRAWERLOG_BENCH
+  drawerlog_bench_irq_entry();
+#endif
+#ifdef DRAWERLOG_RTOS
+  extern void drawerlog_uart_irq(void);
+  drawerlog_uart_irq();
+#else
+  HAL_UART_IRQHandler(&huart2);
+#endif
+}
 
 
 /* USER CODE END 1 */

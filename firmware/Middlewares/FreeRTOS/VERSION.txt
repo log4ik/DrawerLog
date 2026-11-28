@@ -1,0 +1,9 @@
+FreeRTOS-Kernel V11.1.0
+Official source: https://codeload.github.com/FreeRTOS/FreeRTOS-Kernel/tar.gz/refs/tags/V11.1.0
+Archive SHA256: 0e21928b3bcc4f9bcaf7333fb1c8c0299d97e2ec9e13e3faa2c5a7ac8a3bc573
+Port: portable/GCC/ARM_CM0 (STM32C031 Cortex-M0+)
+License: MIT, see LICENSE.md
+Local diagnostic instrumentation: portasm.c non-MPU PendSV body writes PA7
+only for DRAWERLOG_BENCH images. No marker instructions in the product image.
+Pulse includes software save/schedule/restore and exit-marker overhead;
+hardware exception entry/exit and the final BX are outside the marker.

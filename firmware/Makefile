@@ -29,7 +29,12 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build
+RTOS ?= 0
+TICK_HZ ?= 1000
+BENCH ?= 0
+STACK_CHECK ?= 2
+HEAP_BYTES ?= 128
 
 ######################################
 # source
@@ -75,6 +80,16 @@ CFLAGS += -DDRAWERLOG_STORAGE_PROBE
 endif
 
 # ASM sources
+ifeq ($(RTOS),1)
+C_SOURCES := $(filter-out Platform/board.c Platform/measure.c,$(C_SOURCES)) RTOS/board_rtos.c RTOS/measure_rtos.c \
+Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c
+CFLAGS += -DDRAWERLOG_RTOS -DDRAWERLOG_TICK_HZ=$(TICK_HZ) -flto
+ifneq ($(BENCH),0)
+C_SOURCES += RTOS/os_bench.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+CFLAGS += -DDRAWERLOG_BENCH=$(BENCH) -DDRAWERLOG_STACK_CHECK=$(STACK_CHECK) -DDRAWERLOG_HEAP_BYTES=$(HEAP_BYTES)
+endif
+endif
 ASM_SOURCES =  \
 startup_stm32c031xx.s
 
@@ -135,6 +150,10 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
 -IDrivers/CMSIS/Include
 
+ifeq ($(RTOS),1)
+C_INCLUDES += -IRTOS -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+endif
+
 
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
@@ -155,11 +174,17 @@ CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)" -fstack-usage -Wstack-usage=512 -include bu
 #######################################
 # link script
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
+ifeq ($(RTOS),1)
+LDSCRIPT = RTOS/STM32C031C6Tx_FLASH.ld
+endif
 
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
 LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+ifeq ($(RTOS),1)
+LDFLAGS += -flto -fstack-usage
+endif
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -182,7 +207,7 @@ $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
 
 $(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile
-	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
+	TMPDIR=$(abspath $(BUILD_DIR)) $(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@
 
 $(BUILD_DIR)/%.hex: $(BUILD_DIR)/%.elf | $(BUILD_DIR)
@@ -212,3 +237,8 @@ $(BUILD_DIR)/archive.o $(BUILD_DIR)/measure.o $(BUILD_DIR)/flash_archive.o: CFLA
 $(BUILD_DIR)/storage_probe.o: CFLAGS += -Wextra -Werror
 
 $(BUILD_DIR)/sd_archive.o: CFLAGS += -Wextra -Werror
+$(BUILD_DIR)/board_rtos.o $(BUILD_DIR)/measure_rtos.o: CFLAGS += -Wextra -Werror
+# Keep Cortex-M0 naked assembly routines out of the LTO translation unit.
+$(BUILD_DIR)/port.o $(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
+
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=FreeRTOS_Tick_Handler

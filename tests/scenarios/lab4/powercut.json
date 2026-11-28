@@ -1,0 +1,10 @@
+{
+  "duration_ms": 320000,
+  "minimum_events": 30,
+  "commands": [],
+  "final_command": "dst",
+  "name": "powercut",
+  "final_margin_ms": 5000,
+  "max_gap_ms": 1500,
+  "host_safety_seconds": 18000
+}
