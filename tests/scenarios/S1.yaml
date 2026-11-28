@@ -1,0 +1,19 @@
+{
+  "name": "DrawerLog S1",
+  "version": 1,
+  "author": "Логовський Роман Ігорович",
+  "steps": [
+    {
+      "wait-serial": "SELFTEST contact=OK adc=OK mpu=OK"
+    },
+    {
+      "delay": "210000ms"
+    },
+    {
+      "write-serial": "s"
+    },
+    {
+      "delay": "3000ms"
+    }
+  ]
+}

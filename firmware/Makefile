@@ -38,8 +38,11 @@ BUILD_DIR = build
 C_SOURCES =  \
 Core/Src/main.c \
 Platform/board.c \
+Platform/measure.c \
+Platform/sd_archive.c \
 Devices/mpu6050.c \
 App/drawer.c \
+App/archive.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
 Core/Src/stm32c0xx_it.c \
@@ -63,6 +66,13 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+# Capability probe has its own board implementation and output directory.
+# It is never the default product build.
+ifeq ($(DIAGNOSTIC_STORAGE),1)
+C_SOURCES := $(filter-out Platform/board.c,$(C_SOURCES)) Diagnostics/storage_probe.c
+CFLAGS += -DDRAWERLOG_STORAGE_PROBE
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -137,7 +147,7 @@ endif
 
 
 # Generate dependency information
-CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
+CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)" -fstack-usage -Wstack-usage=512 -include build_id.h
 
 
 #######################################
@@ -149,7 +159,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections
+LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -165,7 +175,7 @@ vpath %.c $(sort $(dir $(C_SOURCES)))
 OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
-$(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
+$(BUILD_DIR)/%.o: %.c Makefile build_id.h | $(BUILD_DIR)
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
@@ -198,3 +208,7 @@ clean:
 # *** EOF ***
 
 $(BUILD_DIR)/main.o $(BUILD_DIR)/board.o $(BUILD_DIR)/mpu6050.o $(BUILD_DIR)/drawer.o: CFLAGS += -Wextra -Werror
+$(BUILD_DIR)/archive.o $(BUILD_DIR)/measure.o $(BUILD_DIR)/flash_archive.o: CFLAGS += -Wextra -Werror
+$(BUILD_DIR)/storage_probe.o: CFLAGS += -Wextra -Werror
+
+$(BUILD_DIR)/sd_archive.o: CFLAGS += -Wextra -Werror

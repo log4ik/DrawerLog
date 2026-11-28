@@ -1,0 +1,1249 @@
+{
+  "name": "DrawerLog S3",
+  "version": 1,
+  "author": "Логовський Роман Ігорович",
+  "steps": [
+    {
+      "wait-serial": "SELFTEST contact=OK adc=OK mpu=OK"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "150ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "18ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "11ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "5ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "11ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "5ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "10ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "14ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "9ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "19ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "2ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "17ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "9ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "21ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "12ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "23ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "19ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "4ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "12ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "1ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "17ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "1ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "4ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "16ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "12ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "1ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "11ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "22ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "16ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "2ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "1ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "8ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "11ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "3ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "6ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "write-serial": "dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    },
+    {
+      "delay": "11ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "170ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "230ms"
+    },
+    {
+      "delay": "210000ms"
+    },
+    {
+      "write-serial": "s"
+    },
+    {
+      "delay": "4000ms"
+    }
+  ]
+}

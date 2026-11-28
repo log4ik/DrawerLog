@@ -1,11 +1,24 @@
 #include "board.h"
 
 #include "drawer.h"
+#include "flash_archive.h"
+#include "measure.h"
 #include <stdio.h>
 #include <string.h>
 
 static mpu6050_t imu;
 static drawer_t drawer;
+static archive_t archive;
+static measurement_t stats[9];
+static const char *const stat_names[] = {"loop", "imu_service", "contact_logic", "adc", "archive", "command", "telemetry", "contact_latency", "imu_sample"};
+static unsigned stats_row = 9;
+static uint32_t last_imu_sample;
+extern uint32_t drawerlog_heap_bytes(void);
+static uint32_t previous_loop, contact_due, contact_seen, useful_us, load_at;
+static uint32_t rx_lost, uart_errors, command_count, command_max_ms, command_received;
+static uint32_t adc_first, imu_first;
+static bool contact_previous;
+static uint32_t rx_time[16];
 static volatile bus_status_t bus_state = BUS_OK;
 static uint8_t tx_ring[1024], tx_byte, rx_byte;
 static volatile unsigned tx_head, tx_tail, rx_head, rx_tail;
@@ -13,6 +26,7 @@ static uint8_t rx_ring[16];
 static volatile bool tx_active;
 static uint32_t dropped;
 static uint32_t adc_started, adc_next, state_at;
+static uint32_t application_started;
 static bool adc_pending, selftest;
 static unsigned dump_index, dump_count;
 static drawer_record_t dump_records[32];
@@ -120,8 +134,14 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *h)
 {
     if (h != &huart2) return;
     unsigned next = (rx_head + 1U) % sizeof(rx_ring);
-    if (next != rx_tail) { rx_ring[rx_head] = rx_byte; rx_head = next; }
+    if (next != rx_tail) { rx_ring[rx_head] = rx_byte; rx_time[rx_head] = HAL_GetTick(); rx_head = next; }
+    else ++rx_lost;
     HAL_UART_Receive_IT(&huart2, &rx_byte, 1);
+}
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *h)
+{
+    if (h != &huart2) return;
+    ++uart_errors; HAL_UART_Receive_IT(&huart2, &rx_byte, 1);
 }
 
 static unsigned tx_used(void) { return (tx_head + sizeof(tx_ring) - tx_tail) % sizeof(tx_ring); }
@@ -152,8 +172,8 @@ static const char *names(uint32_t events)
 static void log_record(const char *kind, const drawer_record_t *r)
 {
     char line[256];
-    snprintf(line, sizeof(line), "%s seq=%lu ms=%lu flags=0x%03lx events=%s open=%u light=%u adc=%u imu_ok=%u adc_ok=%u ax=%ld ay=%ld az=%ld err=%u\r\n",
-        kind, (unsigned long)r->seq, (unsigned long)r->ms, (unsigned long)r->flags, names(r->flags),
+    snprintf(line, sizeof(line), "%s seq=%lu boot=%lu ms=%lu flags=0x%03lx events=%s open=%u light=%u adc=%u imu_ok=%u adc_ok=%u ax=%ld ay=%ld az=%ld err=%u\r\n",
+        kind, (unsigned long)r->seq, (unsigned long)r->boot, (unsigned long)r->ms, (unsigned long)r->flags, names(r->flags),
         r->open, r->light, r->input.adc, r->input.imu_valid, r->input.adc_valid,
         (long)r->input.imu.ax, (long)r->input.imu.ay, (long)r->input.imu.az, r->input.error);
     log_text(line);
@@ -176,27 +196,67 @@ void board_start(void)
     __HAL_RCC_TIM14_CLK_ENABLE();
     TIM14->PSC = 47U; TIM14->ARR = 65535U;
     TIM14->EGR = TIM_EGR_UG; TIM14->CR1 = TIM_CR1_CEN;
+    p.Pin = GPIO_PIN_1 | GPIO_PIN_2; p.Mode = GPIO_MODE_OUTPUT_PP;
+    HAL_GPIO_Init(GPIOB, &p);
+    drawer_init(&drawer, 0);
+    archive_open(&archive, flash_archive_io(), &drawer);
+    measure_init();
     uint32_t now = HAL_GetTick();
+    application_started = now;
     mpu_init(&imu, (sensor_bus_t){0, start_bus, poll_bus, cancel_bus}, now);
-    drawer_init(&drawer, now);
-    log_text("DrawerLog lab2 boot mcu=STM32C031C6 uart=115200 clock=48000000\r\n");
-    log_text("HELP p=WHO_AM_I n=probe_0x69 d=journal h=help\r\n");
+    adc_next = now;
+    contact_due = now;
+    log_text("DrawerLog lab3 build=" BUILD_ID " mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_1MHz\r\n");
+    char line[128];
+    snprintf(line, sizeof(line), "ARCHIVE boot=%lu recovered=%u rejected=%lu next=%u\r\n",
+        (unsigned long)archive.boot, drawer.count, (unsigned long)archive.rejected, archive.slot);
+    log_text(line);
+    log_text("HELP p=id n=NACK d=dump s=stats h=help\r\n");
 }
 
 void board_step(void)
 {
     uint32_t now = HAL_GetTick();
+    uint32_t entry = measure_us();
+    if (previous_loop) measure_add(&stats[0], entry - previous_loop);
+    previous_loop = entry;
+    uint32_t task_at = entry;
+    unsigned phase_before = bus_phase, stage_before = imu.stage;
     bool imu_update = mpu_step(&imu, now);
+    if (imu_update && imu.online) {
+        measure_add(&stats[8], (now - imu.started) * 1000U);
+        if (last_imu_sample) {
+            int32_t jitter = (int32_t)(now - last_imu_sample) - 100;
+            if (jitter < stats[8].jitter_min) stats[8].jitter_min = jitter;
+            if (jitter > stats[8].jitter_max) stats[8].jitter_max = jitter;
+            if (now - last_imu_sample > 200U) ++stats[8].skipped;
+        }
+        last_imu_sample = now;
+    }
+    if (bus_phase != phase_before || imu.stage != stage_before || imu_update) {
+        uint32_t elapsed = measure_us() - task_at;
+        measure_add(&stats[1], elapsed); useful_us += elapsed;
+    }
     static uint32_t serviced_ms = UINT32_MAX;
     if (now == serviced_ms && !imu_update) return;
     serviced_ms = now;
+    task_at = measure_us();
+    bool low = HAL_GPIO_ReadPin(CONTACT_PORT, CONTACT_PIN) == GPIO_PIN_RESET;
+    if (low != contact_previous) {
+        contact_previous = low; contact_seen = task_at;
+    }
+    if ((int32_t)(now - contact_due) >= 0) {
+        measure_release(&stats[2], now, contact_due, 1U, 2U);
+        contact_due += (now - contact_due + 1U);
+    }
     drawer_input_t input = {0};
     if (imu_update) {
         input.imu_fresh = true; input.imu_valid = imu.online;
         input.imu = imu.sample; input.error = imu.status;
     }
     if (!adc_pending && (int32_t)(now - adc_next) >= 0) {
-        adc_next = now + 100U; adc_started = now;
+        measure_release(&stats[3], now, adc_next, 100U, 5U);
+        adc_next += ((now - adc_next) / 100U + 1U) * 100U; adc_started = now;
         HAL_GPIO_WritePin(ADC_MARKER_PORT, ADC_MARKER_PIN, GPIO_PIN_SET);
         if (HAL_ADC_Start(&hadc1) == HAL_OK) adc_pending = true;
         else { input.adc_fresh = true; input.adc_valid = false; HAL_GPIO_WritePin(ADC_MARKER_PORT, ADC_MARKER_PIN, GPIO_PIN_RESET); }
@@ -205,12 +265,35 @@ void board_step(void)
         input.adc_fresh = true; input.adc_valid = __HAL_ADC_GET_FLAG(&hadc1, ADC_FLAG_EOC) != 0;
         input.adc = (uint16_t)HAL_ADC_GetValue(&hadc1);
         HAL_ADC_Stop(&hadc1); adc_pending = false;
+        if (input.adc_valid && !adc_first) adc_first = now;
         HAL_GPIO_WritePin(ADC_MARKER_PORT, ADC_MARKER_PIN, GPIO_PIN_RESET);
     }
-    uint32_t events = drawer_step(&drawer, now, HAL_GPIO_ReadPin(CONTACT_PORT, CONTACT_PIN) == GPIO_PIN_RESET, &input);
-    if (events) log_record("EVENT", drawer_record(&drawer, drawer.count - 1U));
+    if (imu_update && input.imu_valid && !imu_first) imu_first = now;
+    uint32_t adc_end = measure_us();
+    if (input.adc_fresh || adc_started == now) {
+        measure_add(&stats[3], adc_end - task_at); useful_us += adc_end - task_at;
+    }
+    task_at = adc_end;
+    uint32_t events = drawer_step(&drawer, now, low, &input);
+    if (events) {
+        drawer.journal[(drawer.head + 31U) % 32U].boot = archive.boot;
+        const drawer_record_t *record = drawer_record(&drawer, drawer.count - 1U);
+        (void)archive_enqueue(&archive, record);
+        if (events & (EV_OPEN | EV_CLOSE)) {
+            HAL_GPIO_WritePin(GPIOB, GPIO_PIN_1, drawer.open ? GPIO_PIN_SET : GPIO_PIN_RESET);
+            uint32_t latency = measure_us() - contact_seen;
+            measure_add(&stats[7], latency);
+            char line[96];
+            snprintf(line, sizeof(line), "REACT seq=%lu edge_us=%lu latency_us=%lu\r\n",
+                (unsigned long)record->seq, (unsigned long)contact_seen, (unsigned long)latency);
+            log_text(line);
+        }
+        log_record("EVENT", record);
+    }
+    uint32_t used = measure_us() - task_at;
+    measure_add(&stats[2], used); useful_us += used;
     HAL_GPIO_WritePin(Led_GPIO_Port, Led_Pin, (drawer.open || drawer.imu_failed || drawer.adc_failed) ? GPIO_PIN_SET : GPIO_PIN_RESET);
-    if (!selftest && now >= 250U) {
+    if (!selftest && (uint32_t)(now - application_started) >= 250U) {
         char line[192];
         snprintf(line, sizeof(line), "SELFTEST contact=OK adc=%s mpu=%s id=0x%02x error=%u hal_error=%lu\r\n",
             drawer.latest.adc_valid ? "OK" : "FAIL", imu.online ? "OK" : "FAIL", imu.id, imu.status, (unsigned long)HAL_I2C_GetError(&hi2c1));
@@ -219,6 +302,7 @@ void board_step(void)
         log_text(line); selftest = true;
     }
     if ((uint32_t)(now - state_at) >= 1000U) {
+        task_at = measure_us();
         state_at = now; char line[256];
         snprintf(line, sizeof(line), "STATE ms=%lu open=%u light=%u adc=%u mv=%lu ax=%ld ay=%ld az=%ld gx=%ld gy=%ld gz=%ld temp_centi=%ld imu_ok=%u adc_ok=%u count=%u dropped=%lu\r\n",
             (unsigned long)now, drawer.open, drawer.light, drawer.latest.adc, (unsigned long)drawer_millivolts(drawer.latest.adc),
@@ -226,24 +310,78 @@ void board_step(void)
             (long)drawer.latest.imu.gx, (long)drawer.latest.imu.gy, (long)drawer.latest.imu.gz, (long)drawer.latest.imu.temperature,
             drawer.latest.imu_valid, drawer.latest.adc_valid, drawer.count, (unsigned long)dropped);
         log_text(line);
+        snprintf(line, sizeof(line), "HEALTH rx_lost=%lu uart_errors=%lu commands=%lu cmd_max_ms=%lu archive_ok=%lu archive_error=%lu archive_lost=%lu pending=%u stack=%lu adc_first_ms=%lu imu_first_ms=%lu heap=%lu\r\n",
+            (unsigned long)rx_lost, (unsigned long)uart_errors, (unsigned long)command_count,
+            (unsigned long)command_max_ms, (unsigned long)archive.committed,
+            (unsigned long)archive.errors, (unsigned long)archive.lost, archive.count,
+            (unsigned long)measure_stack(), (unsigned long)adc_first, (unsigned long)imu_first,
+            (unsigned long)drawerlog_heap_bytes());
+        log_text(line);
+        uint32_t current = measure_us();
+        snprintf(line, sizeof(line), "LOAD useful_fg_us=%lu window_us=%lu spin_cpu_pct=100 irq_included=partial\r\n",
+            (unsigned long)useful_us, (unsigned long)(current - load_at));
+        log_text(line); useful_us = 0; load_at = current;
+        used = measure_us() - task_at;
+        measure_add(&stats[6], used); useful_us += used;
     }
-    if (!command && rx_tail != rx_head) { command = (char)rx_ring[rx_tail]; rx_tail = (rx_tail + 1U) % sizeof(rx_ring); }
-    if (command == 'p' || command == 'n') { if (mpu_diagnostic(&imu, command == 'p' ? 0x68 : 0x69)) command = 0; }
+    task_at = measure_us();
+    bool command_work = false;
+    if (!command && rx_tail != rx_head) {
+        command_work = true;
+        command = (char)rx_ring[rx_tail]; command_received = rx_time[rx_tail];
+        rx_tail = (rx_tail + 1U) % sizeof(rx_ring);
+        ++command_count;
+        /* RX IRQ may have arrived after the loop's earlier snapshot of now. */
+        uint32_t latency = HAL_GetTick() - command_received;
+        if (latency > command_max_ms) command_max_ms = latency;
+    }
+    if (command == 'p' || command == 'n') {
+        if (mpu_diagnostic(&imu, command == 'p' ? 0x68 : 0x69)) { command = 0; command_work = true; }
+    }
     else if (command) {
-        if (command == 'd') {
+        command_work = true;
+        if (command == 's') stats_row = 0;
+        else if (command == 'd' && dump_index >= dump_count) {
             dump_count = drawer.count; dump_index = 0;
             for (unsigned i = 0; i < dump_count; ++i) dump_records[i] = *drawer_record(&drawer, i);
             log_text("JOURNAL begin\r\n");
-        } else if (command == 'h') log_text("HELP p=WHO_AM_I n=probe_0x69 d=journal h=help\r\n");
+        } else if (command == 'h') log_text("HELP p=id n=NACK d=dump s=stats h=help\r\n");
         command = 0;
     }
     if (imu.diagnostic_ready) {
+        command_work = true;
         char line[96];
         snprintf(line, sizeof(line), "DIAG addr=0x%02x status=%u id=0x%02x\r\n", imu.diagnostic_addr, imu.diagnostic_status, imu.data[0]);
         log_text(line); imu.diagnostic_ready = false;
     }
-    if (dump_index < dump_count && tx_used() < 400U) {
+    /* Formatting dump rows can delay the bit-banged I2C state machine enough
+     * to exhaust its transaction timeout. Emit rows between transactions. */
+    if (dump_index < dump_count && tx_used() < 400U && !imu.pending) {
+        command_work = true;
         log_record("JOURNAL", &dump_records[dump_index++]);
         if (dump_index == dump_count) log_text("JOURNAL end\r\n");
+    }
+    if (stats_row < 9 && tx_used() < 300U) {
+        command_work = true;
+        measurement_t *s = &stats[stats_row];
+        char line[256];
+        snprintf(line, sizeof(line), "STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu late_ms=%lu jitter_min_ms=%ld jitter_max_ms=%ld skipped=%lu late_miss=%lu\r\n",
+            stat_names[stats_row++], (unsigned long)s->count, (unsigned long)s->min,
+            (unsigned long)(s->count ? s->sum / s->count : 0), (unsigned long)s->max,
+            (unsigned long)s->late_max, (long)s->jitter_min, (long)s->jitter_max,
+            (unsigned long)s->skipped, (unsigned long)s->deadline_miss);
+        log_text(line);
+    }
+    used = measure_us() - task_at;
+    if (command_work) { measure_add(&stats[5], used); useful_us += used; }
+    /* Flash is deliberately not emulated with a delay. One erase or one
+     * doubleword per turn, only between I2C transactions. */
+    if (!imu.pending && archive.count && !archive.failed) {
+        HAL_GPIO_WritePin(GPIOB, GPIO_PIN_2, GPIO_PIN_SET);
+        task_at = measure_us();
+        (void)archive_step(&archive);
+        used = measure_us() - task_at;
+        HAL_GPIO_WritePin(GPIOB, GPIO_PIN_2, GPIO_PIN_RESET);
+        measure_add(&stats[4], used); useful_us += used;
     }
 }

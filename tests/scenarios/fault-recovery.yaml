@@ -1,0 +1,53 @@
+{
+  "name": "DrawerLog fault-recovery",
+  "version": 1,
+  "author": "Логовський Роман Ігорович",
+  "steps": [
+    {
+      "wait-serial": "SELFTEST contact=OK adc=OK mpu=OK"
+    },
+    {
+      "set-control": {
+        "part-id": "fault",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "2500ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "200ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "set-control": {
+        "part-id": "fault",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "3500ms"
+    },
+    {
+      "write-serial": "s"
+    },
+    {
+      "delay": "3000ms"
+    }
+  ]
+}

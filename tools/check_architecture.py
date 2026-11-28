@@ -3,7 +3,7 @@
 from pathlib import Path
 import re
 root = Path(__file__).resolve().parents[1]
-allowed = {'App': {'drawer.h', 'mpu6050.h', 'stdbool.h', 'stdint.h', 'string.h'},
+allowed = {'App': {'drawer.h', 'archive.h', 'mpu6050.h', 'stdbool.h', 'stddef.h', 'stdint.h', 'string.h'},
            'Devices': {'mpu6050.h', 'stdbool.h', 'stddef.h', 'stdint.h', 'string.h'}}
 for layer, headers in allowed.items():
     for file in (root / 'firmware' / layer).glob('*.[ch]'):

@@ -1,0 +1,79 @@
+{
+  "name": "DrawerLog independent-inputs",
+  "version": 1,
+  "author": "Логовський Роман Ігорович",
+  "steps": [
+    {
+      "wait-serial": "SELFTEST contact=OK adc=OK mpu=OK"
+    },
+    {
+      "set-control": {
+        "part-id": "ldr",
+        "name": "lux",
+        "value": 0
+      }
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 1
+      }
+    },
+    {
+      "delay": "500ms"
+    },
+    {
+      "set-control": {
+        "part-id": "contact",
+        "name": "pressed",
+        "value": 0
+      }
+    },
+    {
+      "delay": "500ms"
+    },
+    {
+      "set-control": {
+        "part-id": "ldr",
+        "name": "lux",
+        "value": 1000
+      }
+    },
+    {
+      "delay": "500ms"
+    },
+    {
+      "set-control": {
+        "part-id": "imu",
+        "name": "accelX",
+        "value": 2
+      }
+    },
+    {
+      "delay": "500ms"
+    },
+    {
+      "set-control": {
+        "part-id": "imu",
+        "name": "accelX",
+        "value": 0
+      }
+    },
+    {
+      "delay": "800ms"
+    },
+    {
+      "write-serial": "d"
+    },
+    {
+      "delay": "3000ms"
+    },
+    {
+      "write-serial": "s"
+    },
+    {
+      "delay": "3000ms"
+    }
+  ]
+}

@@ -23,8 +23,8 @@
       "top": 240,
       "left": 300,
       "attrs": {
-        "channelNames": "SCL,SDA,TX,LED,CONTACT,ADC_MARKER,D6,D7",
-        "bufferSize": "1000000"
+        "channelNames": "SCL,SDA,TX,LED,CONTACT,ADC_MARKER,REACTION,FLASH",
+        "bufferSize": "40000000"
       }
     },
     {
@@ -47,6 +47,16 @@
       }
     },
     {
+      "type": "wokwi-pushbutton",
+      "id": "fault",
+      "top": 280,
+      "left": -130,
+      "attrs": {
+        "label": "SDA fault",
+        "bounce": "0"
+      }
+    },
+    {
       "type": "wokwi-resistor",
       "id": "rscl",
       "top": -120,
@@ -63,9 +73,40 @@
       "attrs": {
         "value": "4700"
       }
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 400,
+      "left": 300,
+      "attrs": {}
     }
   ],
   "connections": [
+    [
+      "nucleo:PB1",
+      "logic:D6",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:PB2",
+      "logic:D7",
+      "gray",
+      []
+    ],
+    [
+      "fault:1.l",
+      "nucleo:PB9",
+      "blue",
+      []
+    ],
+    [
+      "fault:2.l",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
     [
       "$serialMonitor:TX",
       "nucleo:PA3",
@@ -202,6 +243,42 @@
       "nucleo:PB0",
       "logic:D5",
       "magenta",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "sd:SCK",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "sd:DO",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "sd:DI",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "sd:CS",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "sd:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "sd:GND",
+      "black",
       []
     ]
   ],

@@ -23,6 +23,7 @@
 /* USER CODE BEGIN Includes */
 
 #include "board.h"
+#include "measure.h"
 
 /* USER CODE END Includes */
 
@@ -74,6 +75,7 @@ static void MX_USART2_UART_Init(void);
 int main(void)
 {
   /* USER CODE BEGIN 1 */
+  measure_paint();
 
   /* USER CODE END 1 */
 

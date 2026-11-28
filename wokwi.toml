@@ -1,5 +1,11 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-vcdFile = 'wokwi.vcd'
+firmware = 'artifacts/lab3/firmware.hex'
+elf = 'artifacts/lab3/firmware.elf'
+vcdFile = 'wokwi-sd.vcd'
+rfc2217ServerPort = 43624
+
+[[sdcard]]
+image = 'demo/drawerlog-sd.img'
+size = '2M'
+writeback = true

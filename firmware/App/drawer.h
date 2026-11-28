@@ -17,7 +17,7 @@ typedef struct {
     bus_status_t error;
 } drawer_input_t;
 typedef struct {
-    uint32_t seq, ms, flags;
+    uint32_t seq, ms, flags, boot;
     bool open, light;
     drawer_input_t input;
 } drawer_record_t;
