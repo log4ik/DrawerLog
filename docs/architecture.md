@@ -27,3 +27,12 @@ HAL 1.0.1, CMSIS Core 5.3.0, CMSIS Device C0 1.0.0 включені файлам
 Host-тести використовують assert.h. Fake повертає дані, а recorded-call assertions перевіряють точну послідовність регістрів і значень, тобто виконують роль mock. Недолік assert.h: перша невдача зупиняє процес, немає XML-звіту чи незалежного запуску окремих assertions. Vendor/Core/Platform не входять до coverage: вони залежать від MCU-регістрів, interrupts і моделі часу. Їхню інтеграцію перевіряє Wokwi/VCD; фізична електрика та stress UART не перевірені. Пороги CI: ≥95% рядків і ≥90% гілок App/Devices. Пороги не доводять коректність симулятора чи адаптера GPIO.
 
 `.github/workflows/ci.yml` налаштовано на build/test/coverage. Це конфігурація. Віддалений workflow не запускався.
+
+## Розширення ЛР3
+
+`App/archive` кодує записи й виконує scan/queue/commit через read/erase/program callbacks. `Platform/sd_archive` працює через SPI1 із зовнішньою microSD Wokwi: кожен зі 64 слотів займає окремий 512-байтний сектор, під час reclaim 32 сектори очищуються та перевіряються readback. `Platform/flash_archive` збережено для окремої перевірки внутрішньої flash, але не включено в цю збірку. Linker обмежує код 28 КиБ. Алгоритм архіву не залежить від HAL; host-тест моделює bitwise programming і розриви, але не часові характеристики MCU. Boot збережено в записі, щоб uptime різних запусків не виглядав єдиною часовою шкалою.
+
+`Platform/measure` розширює TIM14 лише у foreground, акумулює статистику і виконує stack painting. `Core/sysmem` показує зсув heap break. Додано PB1 reaction/PB2 flash marker і кнопку fault, яка замикає SDA на землю. EXTI/DMA не додаються. Loop і STM32 HAL залишаються єдиною прошивкою без ОС. Точні обмеження таймера/CPU-метрики та неперевірені сценарії описано в `tasks.md` і `limitations.md`.
+
+
+Синхронний reclaim 32 секторів блокує super loop: S3 виміряв затримки вище цілей; це не слід приховувати. Час SD у моделі не є фізичним benchmark карти. TIM14 розширюється SysTick для охоплення кількох переповнень, поки переривання працюють.

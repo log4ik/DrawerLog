@@ -1,0 +1,689 @@
+DrawerLog lab3 build=f0ee628496cb9c4d mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_1MHz
+ARCHIVE boot=1 recovered=0 rejected=0 next=0
+HELP p=id n=NACK d=dump s=stats h=help
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+BUS gpio_idr=100 odr=0 mode=ebf4fa95 pull=24050540 scl=1 sda=0 phase=5
+STATE ms=1000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=397031 window_us=726213 spin_cpu_pct=100 irq_included=partial
+STATE ms=2000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554776 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=3000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554380 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=4000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=553925 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=5000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554850 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=6000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554092 window_us=1000006 spin_cpu_pct=100 irq_included=partial
+STATE ms=7000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554436 window_us=999964 spin_cpu_pct=100 irq_included=partial
+STATE ms=8000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=553964 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=9000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554627 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=10000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=553856 window_us=1000019 spin_cpu_pct=100 irq_included=partial
+STATE ms=11000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554328 window_us=999952 spin_cpu_pct=100 irq_included=partial
+STATE ms=12000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554487 window_us=999996 spin_cpu_pct=100 irq_included=partial
+STATE ms=13000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554388 window_us=999962 spin_cpu_pct=100 irq_included=partial
+STATE ms=14000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=553999 window_us=999997 spin_cpu_pct=100 irq_included=partial
+STATE ms=15000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554542 window_us=999964 spin_cpu_pct=100 irq_included=partial
+STATE ms=16000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554028 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=17000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554276 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=18000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554403 window_us=999997 spin_cpu_pct=100 irq_included=partial
+STATE ms=19000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554327 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=20000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554583 window_us=999971 spin_cpu_pct=100 irq_included=partial
+STATE ms=21000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554307 window_us=1000004 spin_cpu_pct=100 irq_included=partial
+STATE ms=22000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554597 window_us=999961 spin_cpu_pct=100 irq_included=partial
+STATE ms=23000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554483 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=24000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554302 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=25000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554416 window_us=1000003 spin_cpu_pct=100 irq_included=partial
+STATE ms=26000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554007 window_us=999963 spin_cpu_pct=100 irq_included=partial
+STATE ms=27000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554481 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=28000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554135 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=29000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554097 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=30000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554085 window_us=999982 spin_cpu_pct=100 irq_included=partial
+STATE ms=31000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554302 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=32000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554445 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=33000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554238 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=34000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=553924 window_us=999982 spin_cpu_pct=100 irq_included=partial
+STATE ms=35000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554423 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=36000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554490 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=37000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554351 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=38000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554102 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=39000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554452 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=40000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554512 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=41000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554449 window_us=999982 spin_cpu_pct=100 irq_included=partial
+STATE ms=42000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554751 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=43000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554290 window_us=999985 spin_cpu_pct=100 irq_included=partial
+STATE ms=44000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554031 window_us=999985 spin_cpu_pct=100 irq_included=partial
+STATE ms=45000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554280 window_us=999983 spin_cpu_pct=100 irq_included=partial
+STATE ms=46000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554384 window_us=999985 spin_cpu_pct=100 irq_included=partial
+STATE ms=47000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554147 window_us=999958 spin_cpu_pct=100 irq_included=partial
+STATE ms=48000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554387 window_us=999983 spin_cpu_pct=100 irq_included=partial
+STATE ms=49000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554120 window_us=999986 spin_cpu_pct=100 irq_included=partial
+STATE ms=50000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554345 window_us=999984 spin_cpu_pct=100 irq_included=partial
+STATE ms=51000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554239 window_us=999988 spin_cpu_pct=100 irq_included=partial
+STATE ms=52000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554108 window_us=999955 spin_cpu_pct=100 irq_included=partial
+STATE ms=53000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554492 window_us=999984 spin_cpu_pct=100 irq_included=partial
+STATE ms=54000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554528 window_us=999984 spin_cpu_pct=100 irq_included=partial
+STATE ms=55000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554235 window_us=999986 spin_cpu_pct=100 irq_included=partial
+STATE ms=56000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554000 window_us=999986 spin_cpu_pct=100 irq_included=partial
+STATE ms=57000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554175 window_us=999955 spin_cpu_pct=100 irq_included=partial
+STATE ms=58000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554472 window_us=999982 spin_cpu_pct=100 irq_included=partial
+STATE ms=59000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554414 window_us=999986 spin_cpu_pct=100 irq_included=partial
+STATE ms=60000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554276 window_us=999987 spin_cpu_pct=100 irq_included=partial
+STATE ms=61000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554366 window_us=999987 spin_cpu_pct=100 irq_included=partial
+STATE ms=62000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554260 window_us=999956 spin_cpu_pct=100 irq_included=partial
+STATE ms=63000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554439 window_us=999986 spin_cpu_pct=100 irq_included=partial
+STATE ms=64000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554243 window_us=999982 spin_cpu_pct=100 irq_included=partial
+STATE ms=65000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554196 window_us=999983 spin_cpu_pct=100 irq_included=partial
+STATE ms=66000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1044 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554258 window_us=999984 spin_cpu_pct=100 irq_included=partial
+STATE ms=67000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554296 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=68000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554128 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=69000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554350 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=70000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554352 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=71000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554354 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=72000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554275 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=73000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554395 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=74000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554515 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=75000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554569 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=76000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554363 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=77000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554631 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=78000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554601 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=79000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554650 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=80000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554443 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=81000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554424 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=82000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554397 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=83000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554453 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=84000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554475 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=85000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554467 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=86000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554531 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=87000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554589 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=88000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554380 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=89000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554454 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=90000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554667 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=91000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554389 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=92000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554640 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=93000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554389 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=94000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554447 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=95000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554626 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=96000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554616 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=97000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554381 window_us=999981 spin_cpu_pct=100 irq_included=partial
+STATE ms=98000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554588 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=99000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554396 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=100000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554398 window_us=999990 spin_cpu_pct=100 irq_included=partial
+STATE ms=101000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554313 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=102000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554546 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=103000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554515 window_us=999999 spin_cpu_pct=100 irq_included=partial
+STATE ms=104000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554404 window_us=999965 spin_cpu_pct=100 irq_included=partial
+STATE ms=105000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554403 window_us=999964 spin_cpu_pct=100 irq_included=partial
+STATE ms=106000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554873 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=107000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554434 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=108000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554329 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=109000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554466 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=110000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554410 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=111000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554622 window_us=999999 spin_cpu_pct=100 irq_included=partial
+STATE ms=112000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554327 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=113000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554437 window_us=999965 spin_cpu_pct=100 irq_included=partial
+STATE ms=114000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554588 window_us=999996 spin_cpu_pct=100 irq_included=partial
+STATE ms=115000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554524 window_us=999969 spin_cpu_pct=100 irq_included=partial
+STATE ms=116000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554371 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=117000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554503 window_us=999969 spin_cpu_pct=100 irq_included=partial
+STATE ms=118000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554478 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=119000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554458 window_us=999999 spin_cpu_pct=100 irq_included=partial
+STATE ms=120000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554524 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=121000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554403 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=122000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554511 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=123000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554341 window_us=999971 spin_cpu_pct=100 irq_included=partial
+STATE ms=124000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554424 window_us=999966 spin_cpu_pct=100 irq_included=partial
+STATE ms=125000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554525 window_us=999997 spin_cpu_pct=100 irq_included=partial
+STATE ms=126000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554224 window_us=999969 spin_cpu_pct=100 irq_included=partial
+STATE ms=127000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554561 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=128000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554380 window_us=999991 spin_cpu_pct=100 irq_included=partial
+STATE ms=129000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554286 window_us=999963 spin_cpu_pct=100 irq_included=partial
+STATE ms=130000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554574 window_us=999995 spin_cpu_pct=100 irq_included=partial
+STATE ms=131000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554349 window_us=999965 spin_cpu_pct=100 irq_included=partial
+STATE ms=132000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554567 window_us=999995 spin_cpu_pct=100 irq_included=partial
+STATE ms=133000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554323 window_us=999966 spin_cpu_pct=100 irq_included=partial
+STATE ms=134000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554514 window_us=999996 spin_cpu_pct=100 irq_included=partial
+STATE ms=135000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554209 window_us=999967 spin_cpu_pct=100 irq_included=partial
+STATE ms=136000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554448 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=137000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554517 window_us=999967 spin_cpu_pct=100 irq_included=partial
+STATE ms=138000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554334 window_us=999965 spin_cpu_pct=100 irq_included=partial
+STATE ms=139000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554672 window_us=999997 spin_cpu_pct=100 irq_included=partial
+STATE ms=140000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554322 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=141000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554392 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=142000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554540 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=143000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554511 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=144000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554398 window_us=999995 spin_cpu_pct=100 irq_included=partial
+STATE ms=145000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554241 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=146000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554398 window_us=999965 spin_cpu_pct=100 irq_included=partial
+STATE ms=147000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554578 window_us=999999 spin_cpu_pct=100 irq_included=partial
+STATE ms=148000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554218 window_us=999966 spin_cpu_pct=100 irq_included=partial
+STATE ms=149000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554528 window_us=1000001 spin_cpu_pct=100 irq_included=partial
+STATE ms=150000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554054 window_us=999956 spin_cpu_pct=100 irq_included=partial
+STATE ms=151000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554401 window_us=1000000 spin_cpu_pct=100 irq_included=partial
+STATE ms=152000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554063 window_us=999956 spin_cpu_pct=100 irq_included=partial
+STATE ms=153000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554556 window_us=1000000 spin_cpu_pct=100 irq_included=partial
+STATE ms=154000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554088 window_us=999957 spin_cpu_pct=100 irq_included=partial
+STATE ms=155000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554517 window_us=999997 spin_cpu_pct=100 irq_included=partial
+STATE ms=156000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554256 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=157000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554355 window_us=999998 spin_cpu_pct=100 irq_included=partial
+STATE ms=158000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554435 window_us=999970 spin_cpu_pct=100 irq_included=partial
+STATE ms=159000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554400 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=160000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554445 window_us=1000000 spin_cpu_pct=100 irq_included=partial
+STATE ms=161000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554068 window_us=999960 spin_cpu_pct=100 irq_included=partial
+STATE ms=162000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554493 window_us=1000005 spin_cpu_pct=100 irq_included=partial
+STATE ms=163000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554971 window_us=999961 spin_cpu_pct=100 irq_included=partial
+STATE ms=164000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554495 window_us=999968 spin_cpu_pct=100 irq_included=partial
+STATE ms=165000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554377 window_us=1000001 spin_cpu_pct=100 irq_included=partial
+STATE ms=166000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554093 window_us=999960 spin_cpu_pct=100 irq_included=partial
+STATE ms=167000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554429 window_us=1000003 spin_cpu_pct=100 irq_included=partial
+STATE ms=168000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554142 window_us=999957 spin_cpu_pct=100 irq_included=partial
+STATE ms=169000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554466 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=170000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554503 window_us=1000002 spin_cpu_pct=100 irq_included=partial
+STATE ms=171000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554132 window_us=999962 spin_cpu_pct=100 irq_included=partial
+STATE ms=172000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554583 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=173000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554615 window_us=1000001 spin_cpu_pct=100 irq_included=partial
+STATE ms=174000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554109 window_us=999963 spin_cpu_pct=100 irq_included=partial
+STATE ms=175000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554569 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=176000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554399 window_us=999999 spin_cpu_pct=100 irq_included=partial
+STATE ms=177000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554231 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=178000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554561 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=179000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554414 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=180000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554461 window_us=1000002 spin_cpu_pct=100 irq_included=partial
+STATE ms=181000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554100 window_us=999958 spin_cpu_pct=100 irq_included=partial
+STATE ms=182000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554482 window_us=1000004 spin_cpu_pct=100 irq_included=partial
+STATE ms=183000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554837 window_us=999963 spin_cpu_pct=100 irq_included=partial
+STATE ms=184000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554718 window_us=999973 spin_cpu_pct=100 irq_included=partial
+STATE ms=185000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554453 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=186000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554474 window_us=1000001 spin_cpu_pct=100 irq_included=partial
+STATE ms=187000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554010 window_us=999960 spin_cpu_pct=100 irq_included=partial
+STATE ms=188000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554507 window_us=1000005 spin_cpu_pct=100 irq_included=partial
+STATE ms=189000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554862 window_us=999962 spin_cpu_pct=100 irq_included=partial
+STATE ms=190000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554369 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=191000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554419 window_us=999974 spin_cpu_pct=100 irq_included=partial
+STATE ms=192000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554411 window_us=1000000 spin_cpu_pct=100 irq_included=partial
+STATE ms=193000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554060 window_us=999957 spin_cpu_pct=100 irq_included=partial
+STATE ms=194000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554451 window_us=1000004 spin_cpu_pct=100 irq_included=partial
+STATE ms=195000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554029 window_us=999960 spin_cpu_pct=100 irq_included=partial
+STATE ms=196000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554782 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=197000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554487 window_us=1000005 spin_cpu_pct=100 irq_included=partial
+STATE ms=198000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554140 window_us=999960 spin_cpu_pct=100 irq_included=partial
+STATE ms=199000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554762 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=200000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554497 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=201000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554479 window_us=1000009 spin_cpu_pct=100 irq_included=partial
+STATE ms=202000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554271 window_us=999969 spin_cpu_pct=100 irq_included=partial
+STATE ms=203000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554131 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=204000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554244 window_us=999979 spin_cpu_pct=100 irq_included=partial
+STATE ms=205000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554224 window_us=999972 spin_cpu_pct=100 irq_included=partial
+STATE ms=206000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554550 window_us=999978 spin_cpu_pct=100 irq_included=partial
+STATE ms=207000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554235 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=208000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554548 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=209000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554778 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=210000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554514 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=211000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554384 window_us=1000007 spin_cpu_pct=100 irq_included=partial
+STATE ms=212000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554644 window_us=999964 spin_cpu_pct=100 irq_included=partial
+STATE ms=213000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554394 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=214000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554498 window_us=999977 spin_cpu_pct=100 irq_included=partial
+STATE ms=215000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554405 window_us=999976 spin_cpu_pct=100 irq_included=partial
+STATE ms=216000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554492 window_us=999975 spin_cpu_pct=100 irq_included=partial
+STATE ms=217000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554426 window_us=1000008 spin_cpu_pct=100 irq_included=partial
+STATE ms=218000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554467 window_us=999967 spin_cpu_pct=100 irq_included=partial
+STATE ms=219000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554423 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STATE ms=220000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=554509 window_us=999980 spin_cpu_pct=100 irq_included=partial
+STAT name=loop n=2782813 min_us=29 avg_us=79 max_us=11189 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=imu_service n=1069506 min_us=35 avg_us=107 max_us=260 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=contact_logic n=220074 min_us=19 avg_us=21 max_us=105 late_ms=10 jitter_min_ms=0 jitter_max_ms=10 skipped=2211 late_miss=223
+STAT name=adc n=4402 min_us=75 avg_us=83 max_us=161 late_ms=3 jitter_min_ms=-3 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=command n=5 min_us=2509 avg_us=3906 max_us=4543 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=telemetry n=220 min_us=10876 avg_us=10930 max_us=10955 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=contact_latency n=0 min_us=0 avg_us=0 max_us=0 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=imu_sample n=2200 min_us=68000 avg_us=69740 max_us=141000 late_ms=0 jitter_min_ms=-17 jitter_max_ms=73 skipped=0 late_miss=0
+STATE ms=221000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=600463 window_us=1000080 spin_cpu_pct=100 irq_included=partial
+STATE ms=222000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=555685 window_us=1000055 spin_cpu_pct=100 irq_included=partial
+STATE ms=223000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=555175 window_us=999900 spin_cpu_pct=100 irq_included=partial
+STATE ms=224000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=555515 window_us=1000015 spin_cpu_pct=100 irq_included=partial
+STATE ms=225000 open=0 light=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=1060 adc_first_ms=286 imu_first_ms=498 heap=0
+LOAD useful_fg_us=555572 window_us=999834 spin_cpu_pct=100 irq_included=partial

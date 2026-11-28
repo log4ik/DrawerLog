@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "author": "log4ik",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -10,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 240,
+      "left": 300,
+      "attrs": {
+        "channelNames": "SCL,SDA,TX,LED,CONTACT,ADC_MARKER,REACTION,FLASH",
+        "bufferSize": "16000000"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 115,
+      "left": 300,
+      "attrs": {
+        "lux": "10"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "fault",
+      "top": 280,
+      "left": -130,
+      "attrs": {
+        "label": "SDA fault",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rscl",
+      "top": -120,
+      "left": 270,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rsda",
+      "top": -80,
+      "left": 410,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 400,
+      "left": 300,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "nucleo:PB1",
+      "logic:D6",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:PB2",
+      "logic:D7",
+      "gray",
+      []
+    ],
+    [
+      "fault:1.l",
+      "nucleo:PB9",
+      "blue",
+      []
+    ],
+    [
+      "fault:2.l",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:AD0",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "imu:SCL",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "imu:SDA",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D2",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA5",
+      "logic:D3",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "ldr:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "ldr:GND",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "nucleo:PA0",
+      "orange",
+      []
+    ],
+    [
+      "rscl:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rscl:2",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "rsda:1",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "rsda:2",
+      "nucleo:PB9",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "logic:D4",
+      "cyan",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D5",
+      "magenta",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "sd:SCK",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "sd:DO",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "sd:DI",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "sd:CS",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:3V3",
+      "sd:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "sd:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "logic:D1",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

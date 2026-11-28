@@ -1,0 +1,8 @@
+{
+  "name": "LDR voltage stimulus",
+  "author": "DrawerLog test",
+  "pins": [
+    "OUT",
+    "MARK"
+  ]
+}
