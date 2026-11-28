@@ -1,0 +1,17 @@
+{
+  "valid": false,
+  "validation_errors": [
+    "insufficient_mcu_interval",
+    "insufficient_events",
+    "RuntimeError: 180 seconds without UART progress"
+  ],
+  "continuous_mcu_ms": 63000,
+  "event_count": 113,
+  "boot_count": 1,
+  "clock_gaps": [],
+  "fatal": [],
+  "clock_backward_max": 0,
+  "elf_sha256": "7ff950e50e8b1ab1d85b26117fe4fbb193d8621e630f8e8b57507a6fe46e053c",
+  "raw_sha256": "b8add0d62ee5165ba42f5c6c0d07367f7cffbdd3de719324aaf123b81768527d",
+  "scenario_sha256": "214c02f2182647d0626514d8440b4dd7dcd47762ae96f4ba62c49b04677f0f43"
+}

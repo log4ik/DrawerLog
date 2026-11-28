@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "validation_errors": [],
+  "continuous_mcu_ms": 325000,
+  "event_count": 0,
+  "boot_count": 1,
+  "clock_gaps": [],
+  "fatal": [],
+  "clock_backward_max": 0,
+  "elf_sha256": "b5893290fc0d1db181bcc27457848fe03c76a438ddce80b5d60ae59930bed2e9",
+  "raw_sha256": "08c2461032ae31465f020b43bcab014cdc7282f36d5f5782847645d499780366",
+  "scenario_sha256": "e882e3d56d38cf124cd0598376cd826accd144e48a5f44368b2ba7547eb67568"
+}
