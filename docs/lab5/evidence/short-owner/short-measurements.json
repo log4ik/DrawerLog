@@ -1,0 +1,215 @@
+{
+  "stand": "short-owner",
+  "elf": "627ed9ea53282466de071b14252f209537fee75f42ddc5722e54ccceae1141cf",
+  "hex": "4390266f47b5b80c3b2ac176d9598880456ee77477b2a55aa6dd3281af8139bf",
+  "source": "3e35c31756a3c7de",
+  "start_utc": "2026-11-26T23:15:45.155314+00:00",
+  "end_utc": "2026-11-26T23:15:56.885182+00:00",
+  "input": "d11941c18bb3986408d774f167a4f3910046b3018d60b852fde602a458411d2b",
+  "diagram": "123079430c3bc77a2a71d583ad3cdd0578106c911e7049dfafc0801abc6a26e7",
+  "sd_initial": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+  "hashes": {
+    "uart.raw": "69b1305c57ac5483db3342b356920c579fd875bf43f5dbe5946199e0d0ce08ad",
+    "capture.vcd": "d929337c04340563697e5dfea277ec50b769456039c42a8039a703882f713e17",
+    "sd.after.img": "453e99a3dffb33bc81c3f8a904215f47927b7dfa086376360f8333e26e1e6fb3",
+    "result.json": "77d433ce9858de8aec468b3e5ea2cf39cd9b7327258c0d22c414f29df6dfda17"
+  },
+  "valid": false,
+  "errors": [
+    "observed_clock_reversal"
+  ],
+  "app_exit": 0,
+  "collector_exit": 1,
+  "boot": true,
+  "interval_ms": 3000,
+  "first": 1256,
+  "last": 4256,
+  "clock_back": 1,
+  "commands": [
+    {
+      "observed_mcu_ms": 1256,
+      "bytes": "p",
+      "reason": "scenario"
+    },
+    {
+      "observed_mcu_ms": 2256,
+      "bytes": "q",
+      "reason": "scenario"
+    },
+    {
+      "observed_mcu_ms": 3256,
+      "bytes": "s",
+      "reason": "final_statistics"
+    }
+  ],
+  "heartbeats": 4,
+  "events": 6,
+  "transport_issue": null,
+  "lines": {
+    "EVENT": [
+      "EVENT seq=1 boot=1 ms=2335 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0",
+      "EVENT seq=2 boot=1 ms=2350 flags=0x080 events=MPU_ERROR open=1 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3",
+      "EVENT seq=3 boot=1 ms=2535 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3",
+      "EVENT seq=4 boot=1 ms=3235 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3",
+      "EVENT seq=5 boot=1 ms=3435 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3",
+      "EVENT seq=6 boot=1 ms=4135 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3",
+      "EVENT seq=7 boot=1 ms=4335 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=0 adc_ok=1 ax=0 ay=0 az=1000 err=3"
+    ],
+    "DIAG": [
+      "DIAG addr=0x68 status=3 id=0x00"
+    ],
+    "BUS_WAIT": [],
+    "QSTAT": [
+      "QSTAT contact_peak=2 imu_peak=2 uart_peak=1 archive_peak=2 notice_min=17 payload_min=8 sample_drop=0 snapshot_drop=0"
+    ],
+    "ARCHIVE_STAT": [
+      "ARCHIVE_STAT committed=0 durable_max_ms=0"
+    ],
+    "RESOURCE": [
+      "RESOURCE sensor_n=12 sensor_max_us=2090 sensor_timeout=0 storage_n=1 storage_max_us=11888 storage_timeout=0 lines=3/3"
+    ],
+    "ACK_WINDOW": [],
+    "STAT": [
+      "STAT name=loop n=2135 min_us=0 avg_us=999 max_us=1951 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=imu_service n=6580 min_us=16 avg_us=31 max_us=470 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=contact_logic n=2168 min_us=66 avg_us=89 max_us=1369 late_ms=1 jitter_min_ms=-1 jitter_max_ms=1 skipped=11 late_miss=0",
+      "STAT name=adc n=22 min_us=1000 avg_us=1000 max_us=1000 late_ms=1 jitter_min_ms=-1 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=archive n=3 min_us=32208 avg_us=350616 max_us=981618 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=command n=3 min_us=1025 avg_us=5384 max_us=10151 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=telemetry n=3 min_us=12858 avg_us=13791 max_us=15193 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=contact_latency n=4 min_us=40112 avg_us=40265 max_us=40410 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0",
+      "STAT name=imu_sample n=11 min_us=44000 avg_us=44363 max_us=46000 late_ms=4 jitter_min_ms=-1 jitter_max_ms=4 skipped=0 late_miss=0"
+    ],
+    "SELFTEST": [
+      "SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0"
+    ],
+    "FATAL": [],
+    "QP_ERROR": []
+  },
+  "trace": {
+    "last_ns": 5565933275,
+    "file_end_ns": 5565933275,
+    "adc_period_ms": {
+      "n": 43,
+      "min": 99.0032,
+      "avg": 99.97477790697674,
+      "max": 100.6084
+    },
+    "tick_marker_us": {
+      "n": 5557,
+      "min": 19.45,
+      "avg": 120.7564288285046,
+      "max": 397.75
+    },
+    "tick_marker_fraction_pct": 12.07783208500407,
+    "eligible_contact_edges": 10,
+    "missing_contact_reactions": 2,
+    "eligible_contact_results": [
+      {
+        "contact_ns": 1000000000,
+        "stable_until_ns": 1200000000,
+        "open": true,
+        "reaction_count": 0,
+        "latency_ms": null
+      },
+      {
+        "contact_ns": 1200000000,
+        "stable_until_ns": 2300000000,
+        "open": false,
+        "reaction_count": 0,
+        "latency_ms": null
+      },
+      {
+        "contact_ns": 2300000000,
+        "stable_until_ns": 2500000000,
+        "open": true,
+        "reaction_count": 1,
+        "latency_ms": 40.37945
+      },
+      {
+        "contact_ns": 2500000000,
+        "stable_until_ns": 3200000000,
+        "open": false,
+        "reaction_count": 1,
+        "latency_ms": 40.85605
+      },
+      {
+        "contact_ns": 3200000000,
+        "stable_until_ns": 3400000000,
+        "open": true,
+        "reaction_count": 1,
+        "latency_ms": 40.968075
+      },
+      {
+        "contact_ns": 3400000000,
+        "stable_until_ns": 4100000000,
+        "open": false,
+        "reaction_count": 1,
+        "latency_ms": 40.42625
+      },
+      {
+        "contact_ns": 4100000000,
+        "stable_until_ns": 4300000000,
+        "open": true,
+        "reaction_count": 1,
+        "latency_ms": 40.3397
+      },
+      {
+        "contact_ns": 4300000000,
+        "stable_until_ns": 5100000000,
+        "open": false,
+        "reaction_count": 1,
+        "latency_ms": 40.336525
+      },
+      {
+        "contact_ns": 5100000000,
+        "stable_until_ns": 5300000000,
+        "open": true,
+        "reaction_count": 1,
+        "latency_ms": 40.319875
+      },
+      {
+        "contact_ns": 5300000000,
+        "stable_until_ns": 5565933275,
+        "open": false,
+        "reaction_count": 1,
+        "latency_ms": 40.3157
+      }
+    ],
+    "archive_marker_us": {
+      "n": 5,
+      "min": 32281.9,
+      "avg": 264113.175,
+      "max": 1187054.525
+    },
+    "task_marker_ns": {
+      "3": 205340500,
+      "2": 850834675,
+      "4": 1014807225,
+      "1": 1504247375,
+      "0": 1980762975
+    },
+    "method_limits": [
+      "VCD uses simulator clock; no host-time conversion.",
+      "TASK markers include ISR time in the interrupted task, as do kernel run-time stats.",
+      "TICK marker brackets the C FreeRTOS tick handler; exception entry/exit and PendSV are excluded.",
+      "NOTIFY high-to-low brackets the wakeup path including API, scheduling and marker overhead; it is not isolated assembly context-switch cost.",
+      "Contact latency starts at the last external stable edge and includes the required 40 ms debounce.",
+      "End timestamp alone does not validate an hour S2: collector continuity and sparse marker intervals must agree.",
+      "PENDSV (diagnostic image only) brackets software save/schedule/restore plus exit-marker overhead; hardware exception entry/exit and final BX are excluded."
+    ],
+    "max_selected_segment_ms": {
+      "3": 0.792425,
+      "2": 48.25345,
+      "4": 25.758,
+      "1": 4.546725,
+      "0": 0.776975
+    }
+  },
+  "last_state": [
+    "STATE ms=4256 open=1 light=0 adc=3000 mv=2417 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=0 adc_ok=1 count=6 dropped=0"
+  ],
+  "last_health": [
+    "HEALTH rx_lost=0 uart_errors=0 commands=3 cmd_max_ms=5 archive_ok=6 archive_error=0 archive_lost=0 pending=0 stack=556 adc_first_ms=1256 imu_first_ms=158 heap=0"
+  ]
+}

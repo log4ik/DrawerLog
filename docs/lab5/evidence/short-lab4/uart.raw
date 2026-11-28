@@ -1,0 +1,55 @@
+DrawerLog lab4 build=32476477e89577a5 mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_HAL_absolute_VCD
+ARCHIVE boot=1 recovered=0 rejected=0 next=0
+HELP p=id n=NACK d=dump s=stats h=help
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+BUS gpio_idr=100 odr=0 mode=ebf0fa95 pull=24050540 scl=1 sda=0 phase=5
+STATE ms=1000 open=0 light=0 adc=3000 mv=2417 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=312 adc_first_ms=289 imu_first_ms=447 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+RTOS_LOSS event=0 storage=0 tick=1000
+LOAD useful_fg_us=216485 window_us=1012314 spin_cpu_pct=na irq_included=partial preemption_included=1
+REACT seq=1 edge_us=994640 latency_us=40215
+EVENT seq=1 boot=1 ms=1035 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+REACT seq=2 edge_us=1194636 latency_us=40177
+EVENT seq=2 boot=1 ms=1235 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+DIAG addr=0x68 status=0 id=0x68
+STATE ms=2000 open=0 light=0 adc=3000 mv=2417 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=2 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=1 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=1 stack=312 adc_first_ms=289 imu_first_ms=447 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+RTOS_LOSS event=0 storage=0 tick=1000
+LOAD useful_fg_us=343356 window_us=999973 spin_cpu_pct=na irq_included=partial preemption_included=1
+REACT seq=3 edge_us=2294613 latency_us=40177
+EVENT seq=3 boot=1 ms=2335 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+REACT seq=4 edge_us=2494609 latency_us=40177
+EVENT seq=4 boot=1 ms=2535 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+STATE ms=3000 open=0 light=0 adc=3000 mv=2417 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=4 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=2 cmd_max_ms=0 archive_ok=4 archive_error=0 archive_lost=0 pending=0 stack=312 adc_first_ms=289 imu_first_ms=447 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+RTOS_LOSS event=0 storage=0 tick=1000
+LOAD useful_fg_us=1925107 window_us=999987 spin_cpu_pct=na irq_included=partial preemption_included=1
+REACT seq=5 edge_us=3194594 latency_us=40187
+EVENT seq=5 boot=1 ms=3235 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+REACT seq=6 edge_us=3394590 latency_us=40187
+EVENT seq=6 boot=1 ms=3435 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+STAT name=loop n=17296 min_us=48 avg_us=184 max_us=15393 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=imu_service n=15758 min_us=28 avg_us=61 max_us=6663 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=contact_logic n=3198 min_us=12 avg_us=14 max_us=252 late_ms=2 jitter_min_ms=0 jitter_max_ms=0 skipped=2 late_miss=0
+STAT name=adc n=66 min_us=74 avg_us=84 max_us=118 late_ms=2 jitter_min_ms=-2 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=archive n=41 min_us=34 avg_us=40018 max_us=1230091 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=command n=8 min_us=23 avg_us=2295 max_us=3734 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=telemetry n=3 min_us=14313 avg_us=14339 max_us=14365 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=contact_latency n=6 min_us=40177 avg_us=40186 max_us=40215 late_ms=0 jitter_min_ms=0 jitter_max_ms=0 skipped=0 late_miss=0
+STAT name=imu_sample n=32 min_us=47000 avg_us=49437 max_us=61000 late_ms=0 jitter_min_ms=-14 jitter_max_ms=29 skipped=0 late_miss=0
+STATE ms=4000 open=0 light=0 adc=3000 mv=2417 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=6 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=3 cmd_max_ms=0 archive_ok=6 archive_error=0 archive_lost=0 pending=0 stack=312 adc_first_ms=289 imu_first_ms=447 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+RTOS_LOSS event=0 storage=0 tick=1000
+LOAD useful_fg_us=542954 window_us=999977 spin_cpu_pct=na irq_included=partial preemption_included=1
+REACT seq=7 edge_us=4094575 latency_us=40187
+EVENT seq=7 boot=1 ms=4135 flags=0x001 events=OPEN open=1 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0
+REACT seq=8 edge_us=4294571 latency_us=40187
+EVENT seq=8 boot=1 ms=4335 flags=0x002 events=CLOSE open=0 light=0 adc=3000 imu_ok=1 adc_ok=1 ax=0 ay=0 az=1000 err=0

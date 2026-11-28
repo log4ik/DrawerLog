@@ -1,0 +1,9 @@
+digraph DrawerLog {
+ graph [rankdir=TB, compound=true, pad=.1,nodesep=.25,ranksep=.32,bgcolor="white"];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=12, color="#475569"];
+ edge [fontname="Arial",fontsize=10,color="#4b5563",arrowsize=.6];
+ subgraph cluster_contact {label="Contact";c0[label="restoring"];subgraph cluster_observing {label="observing";c1[label="closed"];c2[label="opened"];c1->c2[label="PULSE / OPEN"];c2->c1[label="PULSE / CLOSE"];};c0->c1[label="ARCHIVE_READY"];}
+ subgraph cluster_sensor {label="Sensor / active";s1[label="waiting"];s2[label="transfer"];s1->s2[label="PULSE / pending"];s2->s1[label="SLICE / !pending"];}
+ subgraph cluster_console {label="Console / service";u1[label="idle"];u2[label="dumping"];u1->u2[label="RX(d)"];u2->u1[label="DUMP_END"];}
+ subgraph cluster_sd {label="Storage";m[label="mounting"];r[label="ready"];w[label="writing"];f[label="failed"];m->r[label="64 сектора"];m->f[label="помилка"];r->w[label="STORE"];w->r[label="черга порожня"];w->f[label="помилка"]; }
+}

@@ -1,0 +1,717 @@
+{
+  "historical_s3": [
+    {
+      "version": "lab3-comparison",
+      "date": "2026-11-25 Europe/Kyiv; actual launcher timestamps retained",
+      "scope": "Exactly first30000nativeVCDms; fullscenario andsuffix separate",
+      "matched": {
+        "version": "lab3",
+        "ELF": "b5893290fc0d1db181bcc27457848fe03c76a438ddce80b5d60ae59930bed2e9",
+        "source": "ca7274eff3f824a6",
+        "window_native_ms": 30000,
+        "contact": {
+          "n": 52,
+          "min": 41.465575,
+          "avg": 49.354471153846156,
+          "max": 225.36875
+        },
+        "missing_reactions": 0,
+        "ADC_period_ms": {
+          "n": 287,
+          "min": 85.7641,
+          "avg": 102.0799912891986,
+          "max": 417.757825
+        },
+        "tick_us": {
+          "n": 0,
+          "min": null,
+          "avg": null,
+          "max": null
+        },
+        "tick_fraction_pct": null,
+        "task_fraction_pct": null,
+        "native_VCD_sha256": "2aabd436ac0fda28b20046b2e56bd2497ca599ec934c1d897f5d6e37f1404f56",
+        "full_scenario_valid": true,
+        "full_scenario_interval_mcu_ms": 365616,
+        "scope": "Exactly first30000nativeVCDms; fullscenario andsuffix separate"
+      }
+    },
+    {
+      "version": "lab4",
+      "date": "2026-11-25 Europe/Kyiv; actual launcher timestamps retained",
+      "scope": "Exactly first30000nativeVCDms; full scenario verdict and all suffix data remain separate",
+      "matched": {
+        "version": "rtos1000",
+        "ELF": "7ff950e50e8b1ab1d85b26117fe4fbb193d8621e630f8e8b57507a6fe46e053c",
+        "source": "32476477e89577a5",
+        "window_native_ms": 30000,
+        "contact": {
+          "n": 52,
+          "min": 40.201825,
+          "avg": 40.5747375,
+          "max": 41.278025
+        },
+        "missing_reactions": 0,
+        "ADC_period_ms": {
+          "n": 293,
+          "min": 97.954775,
+          "avg": 99.99100051194539,
+          "max": 100.045475
+        },
+        "tick_us": {
+          "n": 29994,
+          "min": 7.625,
+          "avg": 51.39935820497433,
+          "max": 72.9
+        },
+        "tick_fraction_pct": 5.1402065236455545,
+        "task_fraction_pct": {
+          "3": 19.895212583333333,
+          "0": 18.6820765,
+          "2": 36.75593933333333,
+          "1": 17.435104833333334,
+          "4": 7.206401416666666
+        },
+        "native_VCD_sha256": "a03ae536b7854efad32a0c992cfade1895b3f0f7c310c63f2891d9f6e767cc34",
+        "full_scenario_valid": false,
+        "full_scenario_interval_mcu_ms": 63000,
+        "scope": "Exactly first30000nativeVCDms; full scenario verdict and all suffix data remain separate"
+      }
+    }
+  ],
+  "historical_source_sha256": "284091e154fcb03ed186e8d4b8ad730533fb9d49433753a757993ab86bf4abfd",
+  "original_lab4_hypotheses": [
+    {
+      "id": "H1",
+      "requirement": "contactlate<=2ms",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "failed",
+      "evidence": [
+        "mac-20261124/rtos-SPI-final-01/result.json",
+        "mac-20261124/rtos-SPI-final-01/product.audit.json"
+      ],
+      "current_observed_limit": {
+        "source_id": "3c39b00d32485959",
+        "evidence": "mac-20261124/rtos-SPI-final-01/result.json",
+        "contact_lateness_max_ms": 3,
+        "budget_ms": 2,
+        "late_miss": 1,
+        "skipped_releases": 684,
+        "measured_requirement_status": "failed for this executed inputs scenario",
+        "remaining_required_check": "Current fullS3; do not infer pass from42.0308ms totalreaction alone"
+      },
+      "level": "Currentinputsscenario contactlatenessmax3ms>2ms,1late_miss/684skipped; fullreactionmax42.0308ms<=60ms doesnotestablishperiodbudget. FullS3environmentlimited, matchedfragmentpending."
+    },
+    {
+      "id": "H2",
+      "requirement": "externaledge-to-observed<=2ms before40msdebounce",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "failed",
+      "evidence": [
+        "checks/S3-matched-30s.json",
+        "checks/S3-preemption-figure.json",
+        "mac-20261124/rtos-H3Mday-S3-29-emptyfixed/capture.metrics.json",
+        "checks/S3-matched-current-20261125.json"
+      ],
+      "level": "Current first30s samples improve reaction; fullS3 allMCUmarkers stop64.5s while external contacts continue244.6s,329eligible transitions unserved. A universal2ms observation bound is not met in this evaluated execution.",
+      "updated_utc": "2026-11-25T10:22:28.742190+00:00"
+    },
+    {
+      "id": "H3",
+      "requirement": "RAMincrement<=2048B",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "failed",
+      "evidence": [
+        "checks/static-comparison.json",
+        "checks/spsc-load-build.log",
+        "checks/static-comparison-current.json",
+        "checks/static-comparison-H3M.json",
+        "private/resume-H1-20261124/baseline-clock-observed/derivation.json"
+      ],
+      "level": "Current equal-observer bc1/7e ARM ELF RAM12224−10104=2120B>2048B; hypothesis refuted; old3c/082 delta2120B preserved",
+      "updated_utc": "2026-11-24T21:41:25.560448+00:00"
+    },
+    {
+      "id": "H4",
+      "requirement": "no durable invalidCRC samecutset",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "verified",
+      "evidence": [
+        "private/closure-analysis-20261125/rtos-cut514-H3M-22-emptyfixed.storage-verdict.json",
+        "mac-20261124/baseline-cut1-H3M-22-emptyfixed.pair.result.json",
+        "mac-20261124/baseline-cut128-H3M-22-emptyfixed.pair.result.json",
+        "mac-20261124/baseline-cut514-H3M-22-emptyfixed.pair.result.json",
+        "mac-20261124/rtos-cut1-H3M-22-emptyfixed.pair.result.json",
+        "mac-20261124/rtos-cut128-H3M-22-emptyfixed.pair.result.json"
+      ],
+      "level": "Same three native cut boundaries for both current ELFs; preserved-image CRC/commit recovery verified, no corrupted record accepted. RTOS514 has explicit telemetry gap outside storage verdict.",
+      "updated_utc": "2026-11-25T10:19:29.834295+00:00"
+    },
+    {
+      "id": "H5",
+      "requirement": "double minimum RXloss burst same15byteFIFO",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "environment-limited",
+      "evidence": [
+        "mac-20261124/rtos-UART-boundary-final-01/UART-boundary.audit.json",
+        "private/closure-analysis-20261125/H5-crashed-refined-prefix.audit.json",
+        "mac-20261124/baseline-H3M-UART-refined-21-emptyfixed/UART-boundary.audit.json",
+        "mac-20261124/rtos-H3M-UART-full-31-emptyfixed/result.json"
+      ],
+      "level": "Current baseline refined completed; currentRTOSrefined/full both ownCodeSIGTRAP withoutVCD, so strict nativeRX rate/identity comparison and doubling bound cannot be established. Counter-only prefix retained separately.",
+      "updated_utc": "2026-11-25T10:27:50.281809+00:00"
+    },
+    {
+      "id": "H6",
+      "requirement": "overflow-safe clock,error<=1%VCD with >65ms pauses",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "failed",
+      "evidence": [
+        "checks/S3-matched-30s.json",
+        "checks/S3-preemption-figure.json",
+        "private/closure-analysis-20261125/clock-SCL-reversal.audit.json"
+      ],
+      "level": "Evaluated atomicHAL/TIM14 nearest-wrap method actually returned65503us backward at125s SCL;327 matched contact endpoints remain within0.014ms epoch spread. Cause unknown; no universal architecture impossibility claim.",
+      "updated_utc": "2026-11-25T10:19:29.834295+00:00"
+    },
+    {
+      "id": "H7",
+      "requirement": "internalflash limit retained;SD isolation and preemption",
+      "scenario": "S3,cut,UART,clock,memory",
+      "status": "verified",
+      "evidence": [
+        "checks/S3-matched-30s.json",
+        "checks/S3-preemption-figure.json",
+        "checks/S3-matched-current-20261125.json",
+        "private/closure-analysis-20261125/H7-own-Lab3-reuse.json"
+      ],
+      "level": "Own preserved internalFlash model limit retained; selectedSD current trace directly shows archiveTASK4->contactTASK1 at1240.538475ms and PB1reaction1240.735725ms duringarchive, with exactsource/VCD. This is SD preemption evidence, not an internalFlash erase measurement.",
+      "updated_utc": "2026-11-25T10:22:28.742190+00:00"
+    }
+  ],
+  "current_prefix": {
+    "tick": {
+      "versions": [
+        "tick1000",
+        "tick200"
+      ],
+      "days": [
+        "2026-11-27"
+      ],
+      "duration_from_simulator_zero_ms": 2709,
+      "measurements": {
+        "tick1000": {
+          "contact_eligible": 4,
+          "responses": 2,
+          "contact_max_ms": 40.38865,
+          "contact_ms": [
+            40.38865,
+            40.3558
+          ],
+          "ADC_period_ms": {
+            "n": 14,
+            "min": 99.950675,
+            "avg": 99.99454285714286,
+            "max": 99.999175
+          },
+          "tick_us": {
+            "n": 2700,
+            "min": 14.75,
+            "avg": 119.35698148148148,
+            "max": 546.45
+          },
+          "tick_pct": 11.939889270391117,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
+          "vcd_sha256": "b31551afa77baff5867a038e3be78370cb51432eacf0dd5defcf95098826e433",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1282,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2282,
+              "bytes": "q",
+              "reason": "scenario"
+            }
+          ]
+        },
+        "tick200": {
+          "contact_eligible": 4,
+          "responses": 4,
+          "contact_max_ms": 44.247625,
+          "contact_ms": [
+            43.532625,
+            44.247625,
+            44.10485,
+            44.1107
+          ],
+          "ADC_period_ms": {
+            "n": 17,
+            "min": 99.3629,
+            "avg": 99.9981,
+            "max": 100.6469
+          },
+          "tick_us": {
+            "n": 540,
+            "min": 20.25,
+            "avg": 191.3649074074074,
+            "max": 587.3
+          },
+          "tick_pct": 3.8342605262203433,
+          "archive_us": {
+            "n": 1,
+            "min": 1532636.25,
+            "avg": 1532636.25,
+            "max": 1532636.25
+          },
+          "elf": "0e97fb254c67d4672702310cf0ef2a1ce316160ae703130b810b1ff0e8cbf2ce",
+          "vcd_sha256": "401753ea88277276300032ed959f39e2642b706a5bde59ecc7ab4b9e2d131ae4",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1003,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2003,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3003,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        }
+      },
+      "scope": "same physical stimulus and serial prescription; command times depend on observed STATE; short prefix only"
+    },
+    "blocking": {
+      "versions": [
+        "tick1000",
+        "bus-wait",
+        "storage-wait"
+      ],
+      "days": [
+        "2026-11-27"
+      ],
+      "duration_from_simulator_zero_ms": 2709,
+      "measurements": {
+        "tick1000": {
+          "contact_eligible": 4,
+          "responses": 2,
+          "contact_max_ms": 40.38865,
+          "contact_ms": [
+            40.38865,
+            40.3558
+          ],
+          "ADC_period_ms": {
+            "n": 14,
+            "min": 99.950675,
+            "avg": 99.99454285714286,
+            "max": 99.999175
+          },
+          "tick_us": {
+            "n": 2700,
+            "min": 14.75,
+            "avg": 119.35698148148148,
+            "max": 546.45
+          },
+          "tick_pct": 11.939889270391117,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
+          "vcd_sha256": "b31551afa77baff5867a038e3be78370cb51432eacf0dd5defcf95098826e433",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1282,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2282,
+              "bytes": "q",
+              "reason": "scenario"
+            }
+          ]
+        },
+        "bus-wait": {
+          "contact_eligible": 4,
+          "responses": 2,
+          "contact_max_ms": 40.4368,
+          "contact_ms": [
+            40.371725,
+            40.4368
+          ],
+          "ADC_period_ms": {
+            "n": 14,
+            "min": 99.0042,
+            "avg": 99.92683035714286,
+            "max": 99.999175
+          },
+          "tick_us": {
+            "n": 2700,
+            "min": 15.0,
+            "avg": 118.21689814814815,
+            "max": 537.45
+          },
+          "tick_pct": 11.825846380820519,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "fa0f113e0f80598ad21f96c689ec0b542a13324c443640917a8dc26a07735bad",
+          "vcd_sha256": "7b43c725b067b69a97775fbe07915c13545a1341414ab6285485b9d0e98325a9",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1282,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2282,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3282,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        },
+        "storage-wait": {
+          "contact_eligible": 4,
+          "responses": 2,
+          "contact_max_ms": 40.45355,
+          "contact_ms": [
+            40.3706,
+            40.45355
+          ],
+          "ADC_period_ms": {
+            "n": 14,
+            "min": 99.973925,
+            "avg": 99.99629285714286,
+            "max": 99.999175
+          },
+          "tick_us": {
+            "n": 2700,
+            "min": 15.0,
+            "avg": 118.53203703703704,
+            "max": 575.0
+          },
+          "tick_pct": 11.85737135015233,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "b5e8eaed66a6c5cca7b86bb6fadcd7645109cfd8b16d57d89ecdf888579ddccb",
+          "vcd_sha256": "e768eca92dd5e88343acac451589c50b8529302b5cb1192e90814f38a11b0d6d",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1281,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2281,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3281,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        }
+      },
+      "scope": "same physical stimulus and serial prescription; command times depend on observed STATE; short prefix only"
+    },
+    "RTC": {
+      "versions": [
+        "tick200",
+        "long200"
+      ],
+      "days": [
+        "2026-11-27"
+      ],
+      "duration_from_simulator_zero_ms": 4000,
+      "measurements": {
+        "tick200": {
+          "contact_eligible": 6,
+          "responses": 6,
+          "contact_max_ms": 44.247625,
+          "contact_ms": [
+            43.532625,
+            44.247625,
+            44.10485,
+            44.1107,
+            43.5468,
+            43.545225
+          ],
+          "ADC_period_ms": {
+            "n": 30,
+            "min": 99.3629,
+            "avg": 99.99874333333334,
+            "max": 100.6469
+          },
+          "tick_us": {
+            "n": 798,
+            "min": 20.25,
+            "avg": 181.70842731829575,
+            "max": 708.45
+          },
+          "tick_pct": 3.6386444666347875,
+          "archive_us": {
+            "n": 3,
+            "min": 24137.525,
+            "avg": 532045.1333333333,
+            "max": 1532636.25
+          },
+          "elf": "0e97fb254c67d4672702310cf0ef2a1ce316160ae703130b810b1ff0e8cbf2ce",
+          "vcd_sha256": "401753ea88277276300032ed959f39e2642b706a5bde59ecc7ab4b9e2d131ae4",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1003,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2003,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3003,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        },
+        "long200": {
+          "contact_eligible": 6,
+          "responses": 6,
+          "contact_max_ms": 68.4273,
+          "contact_ms": [
+            68.4273,
+            68.409275,
+            48.03195,
+            53.03345,
+            63.0332,
+            63.0332
+          ],
+          "ADC_period_ms": {
+            "n": 30,
+            "min": 85.47885,
+            "avg": 99.907665,
+            "max": 115.99975
+          },
+          "tick_us": {
+            "n": 798,
+            "min": 20.25,
+            "avg": 143.22380952380954,
+            "max": 667.325
+          },
+          "tick_pct": 2.867940270586857,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "53a98434441f7021a6eaf4778cc2f1059b1a1b5163e7be99e11e713471656df9",
+          "vcd_sha256": "d66b1883fd8728db33ca6a46d02aca9cd5e3ce0d5bbbe707553f0744538fc217",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1021,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2037,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3053,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        }
+      },
+      "scope": "same physical stimulus and serial prescription; command times depend on observed STATE; short prefix only"
+    },
+    "common-versions": {
+      "versions": [
+        "lab3-comparison",
+        "lab4",
+        "tick1000"
+      ],
+      "days": [
+        "2026-11-27"
+      ],
+      "duration_from_simulator_zero_ms": 2709,
+      "measurements": {
+        "lab3-comparison": {
+          "contact_eligible": 4,
+          "responses": 4,
+          "contact_max_ms": 215.07315,
+          "contact_ms": [
+            43.20275,
+            215.07315,
+            42.019575,
+            42.025175
+          ],
+          "ADC_period_ms": {
+            "n": 22,
+            "min": 11.29475,
+            "avg": 108.96569090909091,
+            "max": 388.716925
+          },
+          "tick_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "tick_pct": null,
+          "archive_us": {
+            "n": 33,
+            "min": 40.925,
+            "avg": 12825.047727272728,
+            "max": 324125.375
+          },
+          "elf": "b5893290fc0d1db181bcc27457848fe03c76a438ddce80b5d60ae59930bed2e9",
+          "vcd_sha256": "cd6942b19a3a9318e057e8ae165cf4317dd695956b70ae03d4a7ad007b9695d6",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1000,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2000,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3000,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        },
+        "lab4": {
+          "contact_eligible": 4,
+          "responses": 4,
+          "contact_max_ms": 40.765825,
+          "contact_ms": [
+            40.765825,
+            40.723325,
+            40.700425,
+            40.69625
+          ],
+          "ADC_period_ms": {
+            "n": 24,
+            "min": 97.715825,
+            "avg": 99.9034125,
+            "max": 100.0119
+          },
+          "tick_us": {
+            "n": 2702,
+            "min": 8.25,
+            "avg": 48.06979089563286,
+            "max": 70.025
+          },
+          "tick_pct": 4.808753051377789,
+          "archive_us": {
+            "n": 33,
+            "min": 55.75,
+            "avg": 48481.43939393939,
+            "max": 1230112.25
+          },
+          "elf": "7ff950e50e8b1ab1d85b26117fe4fbb193d8621e630f8e8b57507a6fe46e053c",
+          "vcd_sha256": "d1f07386e3fc8116c39475c2a372f4503bdfe88026a3923eaf48f3828a00c6ec",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1000,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2000,
+              "bytes": "q",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 3000,
+              "bytes": "s",
+              "reason": "final_statistics"
+            }
+          ]
+        },
+        "tick1000": {
+          "contact_eligible": 4,
+          "responses": 2,
+          "contact_max_ms": 40.38865,
+          "contact_ms": [
+            40.38865,
+            40.3558
+          ],
+          "ADC_period_ms": {
+            "n": 14,
+            "min": 99.950675,
+            "avg": 99.99454285714286,
+            "max": 99.999175
+          },
+          "tick_us": {
+            "n": 2700,
+            "min": 14.75,
+            "avg": 119.35698148148148,
+            "max": 546.45
+          },
+          "tick_pct": 11.939889270391117,
+          "archive_us": {
+            "n": 0,
+            "min": null,
+            "avg": null,
+            "max": null
+          },
+          "elf": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
+          "vcd_sha256": "b31551afa77baff5867a038e3be78370cb51432eacf0dd5defcf95098826e433",
+          "observed_commands": [
+            {
+              "observed_mcu_ms": 1282,
+              "bytes": "p",
+              "reason": "scenario"
+            },
+            {
+              "observed_mcu_ms": 2282,
+              "bytes": "q",
+              "reason": "scenario"
+            }
+          ]
+        }
+      },
+      "scope": "same physical stimulus and serial prescription; command times depend on observed STATE; short prefix only"
+    }
+  }
+}

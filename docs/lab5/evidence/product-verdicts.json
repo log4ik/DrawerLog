@@ -1,0 +1,292 @@
+{
+  "FR-02-target": {
+    "confirmed": true,
+    "observed": {
+      "open_in_dark": [
+        {
+          "seq": 1,
+          "boot": 1,
+          "ms": 2035,
+          "flags": "0x001",
+          "events": "OPEN",
+          "open": 1,
+          "light": 0,
+          "adc": 3000,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "err": 0
+        }
+      ],
+      "light_only_closed": [
+        {
+          "seq": 1,
+          "boot": 1,
+          "ms": 5081,
+          "flags": "0x004",
+          "events": "LIGHT_ON",
+          "open": 0,
+          "light": 1,
+          "adc": 900,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "err": 0
+        }
+      ]
+    },
+    "sources": [
+      "native/short-boundaries/short-measurements.json",
+      "native/short-closed-light/short-measurements.json"
+    ]
+  },
+  "FR-04-target": {
+    "confirmed": true,
+    "observed": {
+      "switch_on": [
+        {
+          "seq": 3,
+          "boot": 1,
+          "ms": 2581,
+          "flags": "0x004",
+          "events": "LIGHT_ON",
+          "open": 0,
+          "light": 1,
+          "adc": 1200,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "err": 0
+        }
+      ],
+      "switch_off": [
+        {
+          "seq": 4,
+          "boot": 1,
+          "ms": 4581,
+          "flags": "0x008",
+          "events": "LIGHT_OFF",
+          "open": 0,
+          "light": 0,
+          "adc": 1800,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "err": 0
+        }
+      ],
+      "middle_on": [
+        {
+          "ms": 4281,
+          "open": 0,
+          "light": 1,
+          "adc": 1500,
+          "mv": 1208,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "gx": 0,
+          "gy": 0,
+          "gz": 0,
+          "temp_centi": 3653,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "count": 3,
+          "dropped": 0
+        }
+      ],
+      "middle_off": [
+        {
+          "ms": 6281,
+          "open": 0,
+          "light": 0,
+          "adc": 1500,
+          "mv": 1208,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "gx": 0,
+          "gy": 0,
+          "gz": 0,
+          "temp_centi": 3653,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "count": 4,
+          "dropped": 0
+        }
+      ]
+    },
+    "sources": [
+      "native/short-boundaries/short-measurements.json"
+    ]
+  },
+  "FR-06-target": {
+    "confirmed": false,
+    "observed": {
+      "hits": [],
+      "rest_seen": false
+    },
+    "sources": [
+      "native/short-boundaries/short-measurements.json",
+      "native/short-closed-shock/short-measurements.json"
+    ]
+  },
+  "FR-07-target": {
+    "confirmed": true,
+    "observed": {
+      "fixture_tilt_starts_ms": 7000,
+      "fixture_level_returns_ms": 8000,
+      "tilt": [
+        {
+          "seq": 2,
+          "boot": 1,
+          "ms": 7428,
+          "flags": "0x020",
+          "events": "TILT",
+          "open": 0,
+          "light": 0,
+          "adc": 4095,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 713,
+          "ay": 0,
+          "az": 700,
+          "err": 0
+        }
+      ],
+      "level": [
+        {
+          "seq": 3,
+          "boot": 1,
+          "ms": 8130,
+          "flags": "0x040",
+          "events": "LEVEL",
+          "open": 0,
+          "light": 0,
+          "adc": 4095,
+          "imu_ok": 1,
+          "adc_ok": 1,
+          "ax": 0,
+          "ay": 0,
+          "az": 1000,
+          "err": 0
+        }
+      ]
+    },
+    "sources": [
+      "native/short-closed-shock/short-measurements.json"
+    ]
+  },
+  "FR-08-target": {
+    "confirmed": false,
+    "observed": {
+      "same_record": []
+    },
+    "sources": [
+      "native/short-boundaries/short-measurements.json",
+      "native/short-closed-light/short-measurements.json"
+    ]
+  },
+  "FR-12-target": {
+    "confirmed": false,
+    "observed": {
+      "vcd_sha256": "630eb986aa76c2df93117b648f4d178bebb01eb648c53d8c8bf998927b7f2f59",
+      "received": [
+        [
+          "d",
+          1915589050,
+          1915675855.5555556
+        ]
+      ],
+      "tx_bytes": 6055,
+      "raw_bytes": 6055,
+      "pairs": [
+        {
+          "command": "d",
+          "text": "JOURNAL end",
+          "to_end_ms": 422.56522499999977
+        }
+      ],
+      "uart_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "vcd_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "both_show_all_32": true
+    },
+    "sources": [
+      "native/short-full-journal/short-measurements.json"
+    ]
+  }
+}

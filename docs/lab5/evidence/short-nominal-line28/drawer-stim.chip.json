@@ -1,0 +1,1 @@
+{"name":"DrawerLog deterministic stimulus","pins":["CONTACT","ADC","SDA","SCL","MARK"],"controls":[{"id":"mode","label":"Mode","type":"range","min":0,"max":4,"step":1},{"id":"faultKind","label":"Fault kind","type":"range","min":1,"max":2,"step":1}]}

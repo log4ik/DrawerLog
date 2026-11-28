@@ -1,0 +1,19 @@
+{
+  "source_id": "c5bd8978f870a092",
+  "elf_sha256": "a5d0689cb930197d6c4bcc39cc55258a2b6b565c0762b81ac7992ab454d83282",
+  "hex_sha256": "8bf6a2736ace9b646578bb9ded5564d8b693e1aecf678c6eb29ab836153d763d",
+  "initial_media_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+  "continuous_mcu_ms": 14000,
+  "heartbeat_count": 15,
+  "event_count": 0,
+  "valid": false,
+  "validation_errors": [
+    "insufficient_mcu_interval",
+    "fatal"
+  ],
+  "fatal": [
+    "FATAL assert"
+  ],
+  "uart_sha256": "d0ec43efe8c7cbad3d763fcd7a99657f5207088cb806bcda450d11ddcdd88627",
+  "vcd_sha256": "9268f0e3cf5b488659da554b2270ec98816c72d80c003ad3d0c9c9ddba709767"
+}

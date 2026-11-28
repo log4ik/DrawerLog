@@ -1,0 +1,6 @@
+digraph DrawerLog {
+ graph [rankdir=LR, compound=true, pad=.1,nodesep=.25,ranksep=.32,bgcolor="white"];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=12, color="#475569"];
+ edge [fontname="Arial",fontsize=10,color="#4b5563",arrowsize=.6];
+ subgraph cluster_sensor {label="Sensor / active";s1[label="waiting"];s2[label="transfer"];s1->s2[label="PULSE / pending"];s2->s1[label="SLICE / !pending"];}
+}

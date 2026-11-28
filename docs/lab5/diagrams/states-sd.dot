@@ -1,0 +1,6 @@
+digraph DrawerLog {
+ graph [rankdir=LR, compound=true, pad=.1,nodesep=.25,ranksep=.32,bgcolor="white"];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=12, color="#475569"];
+ edge [fontname="Arial",fontsize=10,color="#4b5563",arrowsize=.6];
+ subgraph cluster_sd {label="Storage";m[label="mounting"];r[label="ready"];w[label="writing"];f[label="failed"];m->r[label="64 сектора"];m->f[label="помилка"];r->w[label="STORE"];w->r[label="черга порожня"];w->f[label="помилка"]; }
+}

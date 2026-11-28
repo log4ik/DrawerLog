@@ -1,0 +1,6 @@
+digraph DrawerLog {
+ graph [rankdir=LR, compound=true, pad=.1,nodesep=.25,ranksep=.32,bgcolor="white"];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=12, color="#475569"];
+ edge [fontname="Arial",fontsize=10,color="#4b5563",arrowsize=.6];
+ subgraph cluster_console {label="Console / service";u1[label="idle"];u2[label="dumping"];u1->u2[label="RX(d)"];u2->u1[label="DUMP_END"];}
+}

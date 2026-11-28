@@ -1,0 +1,13 @@
+digraph DrawerLog {
+ graph [rankdir=TB,nodesep=.72,ranksep=.36,pad=.04,bgcolor="white"];
+ node [shape=box,style="rounded,filled",fillcolor="#f3f5f7",fontname="Arial",fontsize=15];
+ edge [fontname="Arial",fontsize=13,arrowsize=.7];
+ imu[label="Sensor / I²C"];contact[label="Contact / PA1 / ADC"];console[label="Console / UART"];sd[label="Storage / SPI"];
+ {rank=same;imu;console}
+ {rank=same;contact;sd}
+ imu -> console[dir=both,label="PROBE ⇄ результат"];
+ imu -> contact[label="SAMPLE"];
+ contact -> console[dir=both,label="події, стан ⇄ dump"];
+ contact -> sd[dir=both,label="STORE ⇄ RESTORE"];
+ sd -> console[label="підтвердження,\nпомилка"];
+}

@@ -1,0 +1,65 @@
+{
+  "fault_marker_ms": [
+    [
+      0.0,
+      0
+    ],
+    [
+      1500.0,
+      1
+    ],
+    [
+      2300.0,
+      0
+    ]
+  ],
+  "uart_events": [
+    [
+      1518,
+      "MPU_ERROR"
+    ],
+    [
+      2335,
+      "OPEN"
+    ],
+    [
+      2535,
+      "CLOSE"
+    ],
+    [
+      2749,
+      "MPU_RECOVER"
+    ],
+    [
+      3235,
+      "OPEN"
+    ],
+    [
+      3435,
+      "CLOSE"
+    ],
+    [
+      4135,
+      "OPEN"
+    ],
+    [
+      4335,
+      "CLOSE"
+    ],
+    [
+      5079,
+      "SHOCK"
+    ],
+    [
+      5135,
+      "OPEN"
+    ],
+    [
+      5335,
+      "CLOSE"
+    ]
+  ],
+  "mcu_epoch_note": "External generator zero and HAL epoch differ; use contact matching to align or report individual time bases.",
+  "first_successful_burst_after_reconnect_ns": 2752726875,
+  "reconnect_to_valid_sample_ms": 452.72687499999984
+}

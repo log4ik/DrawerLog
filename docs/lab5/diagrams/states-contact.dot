@@ -1,0 +1,6 @@
+digraph DrawerLog {
+ graph [rankdir=LR, compound=true, pad=.1,nodesep=.25,ranksep=.32,bgcolor="white"];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=12, color="#475569"];
+ edge [fontname="Arial",fontsize=10,color="#4b5563",arrowsize=.6];
+ subgraph cluster_contact {label="Contact";c0[label="restoring"];subgraph cluster_observing {label="observing";c1[label="closed"];c2[label="opened"];c1->c2[label="PULSE / OPEN"];c2->c1[label="PULSE / CLOSE"];};c0->c1[label="ARCHIVE_READY"];}
+}

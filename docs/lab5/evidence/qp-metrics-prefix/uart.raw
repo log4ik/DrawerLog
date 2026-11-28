@@ -1,0 +1,32 @@
+DrawerLog lab5 build=c5bd8978f870a092 mcu=STM32C031C6 storage=SD_SPI uart=115200 clock=48000000 timer=TIM14_HAL_absolute_VCD
+ARCHIVE boot=1 recovered=0 rejected=0 next=0
+SELFTEST contact=OK adc=OK mpu=OK id=0x68 error=0 hal_error=0
+STATE ms=1282 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=492 adc_first_ms=1282 imu_first_ms=155 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+LOAD useful_fg_us=563513 window_us=1336042 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000
+STATE ms=2282 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=0 cmd_max_ms=0 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=492 adc_first_ms=1282 imu_first_ms=155 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+LOAD useful_fg_us=546901 window_us=990071 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000
+ARCHIVE_STAT committed=0 durable_max_ms=0
+QSTAT contact_peak=2 imu_peak=1 uart_peak=4 archive_peak=1 notice_min=16 payload_min=9 sample_drop=0 snapshot_drop=0
+STATE ms=3282 open=0 light=0 adc=4095 mv=3300 ax=0 ay=0 az=1000 gx=0 gy=0 gz=0 temp_centi=2401 imu_ok=1 adc_ok=1 count=0 dropped=0
+HEALTH rx_lost=0 uart_errors=0 commands=5 cmd_max_ms=1 archive_ok=0 archive_error=0 archive_lost=0 pending=0 stack=492 adc_first_ms=1282 imu_first_ms=155 heap=0
+UART_ERRORS callbacks=0 ore=0
+CLOCK_BACKWARD n=0 before=0 after=0 coarse_us=0 phase=0 ipsr=0
+LOAD useful_fg_us=564475 window_us=993930 spin_cpu_pct=na irq_included=partial preemption_included=1
+RTOS_LOSS event=0 storage=0 tick=1000
+TASK name=contact runtime_us=719991 total_us=3796111 free_min_words=49 priority=4 state=2
+TASK name=imu runtime_us=2357916 total_us=3809148 free_min_words=31 priority=2 state=1
+TASK name=uart runtime_us=70255 total_us=3822042 free_min_words=73 priority=3 state=0
+TASK name=archive runtime_us=417471 total_us=3834151 free_min_words=47 priority=1 state=2
+TASK name=IDLE runtime_us=242472 total_us=3843157 free_min_words=43 priority=0 state=1
+HEAP free=0 min_ever_free=0 total=0 static_objects=1 msp_used=564
+
+FATAL assert
+STATE ms=4282 open=0 light=0 adc=4095 mv=3300 ax=
